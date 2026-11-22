@@ -25,7 +25,7 @@ custommenus:
 menu: []
 
 fontawesome:
-  enabled: true
+  enabled: false
   local: false
 
 # Monolingual site: the switcher is off, matching the previous Hadron setup.
