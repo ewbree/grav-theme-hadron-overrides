@@ -6,11 +6,13 @@
   `css/custom.css` ignore `accent-color`. To be fixed on a new branch later.
 - [ ] **Duplicate CSS:** check `css/custom.css` and `css/custom/*.css` against
   `user/themes/hadron/css/` on the live site and list the overlapping rules.
-- [ ] **Live test, mobile menu:** verify the mobile menu still works after the `js/hadron.js`
+- [X] **Live test, mobile menu:** verify the mobile menu still works after the `js/hadron.js`
   changes.
-- [ ] **Live test, missing Hadron:** on a copy only, rename `user/themes/hadron` and confirm the
+  - hadron.js has to exist. Menu otherwise breaks 100%
+- [X] **Live test, missing Hadron:** on a copy only, rename `user/themes/hadron` and confirm the
   clear error from `hadron-ewbree-changes.php` appears.
-- [ ] **Push and merge:** push `Security-fixes`, then merge into `main` (human action).
+  - PHP does not appear. But it does clearly note that Hadron is missing.
+- [X] **Push and merge:** push `Security-fixes`, then merge into `main` (human action).
 
 ## Later features
 
