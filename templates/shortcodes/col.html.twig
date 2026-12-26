@@ -1,1 +1,3 @@
-<div class="col {{ params.side|default('left') }}">{{ content|raw }}</div>
+{# content|raw is intentional: page editors can write HTML. Only trusted editors should have page-edit rights. #}
+{% set side = params.side|default('left') %}
+<div class="col {{ side in ['left', 'right'] ? side : 'left' }}">{{ content|raw }}</div>

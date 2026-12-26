@@ -13,6 +13,7 @@
   'use strict';
 
   try {
+    // Only this key is removed. Other scripts storing data in localStorage are unaffected.
     localStorage.removeItem('quark2-theme');
   } catch (e) {}
 

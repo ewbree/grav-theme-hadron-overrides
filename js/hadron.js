@@ -35,8 +35,10 @@ jQuery(document).ready(function ($) {
     });
 });
 document.querySelectorAll('oembed[url]').forEach(element => {
+    const url = element.getAttribute('url');
+    if (!/^https?:\/\//i.test(url)) return;
     const anchor = document.createElement('a');
-    anchor.setAttribute('href', element.getAttribute('url'));
+    anchor.setAttribute('href', url);
     anchor.className = 'embedly-card';
     anchor.dataset.cardAlign = 'left';
     anchor.dataset.cardControls = 0;
@@ -71,7 +73,12 @@ class ResponsiveTable {
         return tableHeaderTextArr;
     }
     rewriteStyleAttribute(cell) {
-        const styleAttr = cell.getAttribute("style").split(": ")[1].split(";")[0];
+        const style = cell.getAttribute("style");
+        if (!style || !style.includes(": ")) {
+            cell.setAttribute("style", "");
+            return;
+        }
+        const styleAttr = style.split(": ")[1].split(";")[0];
         if (styleAttr)
             cell.setAttribute("data-text-align", styleAttr);
         cell.setAttribute("style", "");
