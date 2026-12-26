@@ -12,6 +12,10 @@
 (function () {
   'use strict';
 
+  if (document.documentElement.getAttribute('data-theme-toggle') === 'on') {
+    return;
+  }
+
   try {
     localStorage.removeItem('quark2-theme');
   } catch (e) {}

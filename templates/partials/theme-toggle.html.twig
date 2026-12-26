@@ -1,3 +1,18 @@
-{# The site is light-only: the appearance toggle is intentionally not rendered. #}
-{# Hadron includes this partial in the navbar and the mobile menu; an empty #}
-{# override removes both without touching Hadron's base template. #}
+{% if theme_var('theme-toggle') %}
+{% set labeled = labeled|default(false) %}
+<button type="button"
+        class="theme-toggle"
+        data-theme-toggle
+        data-label-auto="{{ 'THEME_QUARK2.THEME_TOGGLE.AUTO'|t|e('html_attr') }}"
+        data-label-light="{{ 'THEME_QUARK2.THEME_TOGGLE.LIGHT'|t|e('html_attr') }}"
+        data-label-dark="{{ 'THEME_QUARK2.THEME_TOGGLE.DARK'|t|e('html_attr') }}"
+        data-aria-template="{{ 'THEME_QUARK2.THEME_TOGGLE.ARIA_LABEL'|t|e('html_attr') }}"
+        data-title-template="{{ 'THEME_QUARK2.THEME_TOGGLE.TITLE'|t|e('html_attr') }}"
+        aria-label="{{ 'THEME_QUARK2.THEME_TOGGLE.LABEL'|t|e('html_attr') }}"
+        title="{{ 'THEME_QUARK2.THEME_TOGGLE.LABEL'|t|e('html_attr') }}">
+    <i class="icon icon-sun   fa-solid fa-sun"   aria-hidden="true"></i>
+    <i class="icon icon-moon  fa-solid fa-moon"  aria-hidden="true"></i>
+    <i class="icon icon-auto  fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+    {% if labeled %}<span style="margin-left:.5rem;">{{ 'THEME_QUARK2.THEME_TOGGLE.LABEL'|t }}</span>{% endif %}
+</button>
+{% endif %}
