@@ -250,9 +250,6 @@ ADMIN:
 THEME:
   APPEARANCE:
     TITLE: Appearance
-    THEME_TOGGLE:
-      LABEL: Show Theme Toggle
-      HELP: When enabled, visitors can switch between light and dark mode from the navigation bar.
     THEME_MODE:
       LABEL: Theme Mode Default
       HELP: Default appearance before a user makes a choice. Users can still toggle in the UI.

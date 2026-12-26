@@ -39,11 +39,5 @@ class HadronEwbreeChanges extends Hadron
 
         $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; }');
         $this->grav['assets']->add('theme://js/hadron.js');
-
-        $toggleOn = (bool) $this->config->get('theme.theme-toggle', true);
-        $this->grav['assets']->addInlineJs(
-            'document.documentElement.setAttribute("data-theme-toggle", "' . ($toggleOn ? 'on' : 'off') . '");',
-            ['position' => 'head', 'priority' => 100]
-        );
     }
 }
