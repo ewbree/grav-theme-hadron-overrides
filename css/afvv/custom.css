@@ -1,0 +1,151 @@
+
+/* @import "./fonts.css"; */
+/* @import "./homepage.css"; */
+@import "./navbar.css";
+/* @import "./contact.css"; */
+/* @import "./images.css"; */
+/* @import "./featured.css"; */
+
+
+/** GLOBAL **/
+/* Controls the width of the entire webpage (set in Theme Settings → Appearance → Layout) */
+.container {
+    max-width: var(--afvv-page-width, 1500px) !important;
+}
+
+html {
+    background-color: #eaeaea;
+}
+
+body {
+    background-color: transparent;
+    animation: fadeIn 0.25s ease-out both;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Adheres to browsers preferring no motion for user with vestibular motion disorders */
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+
+a:link {
+  text-decoration: none;
+}
+a:visited {
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+a:active {
+  text-decoration: underline;
+}
+
+:root[data-theme=light] {
+  --q2-link: #0645ad;
+}
+:root[data-theme=dark] {
+  --q2-link: #6ea8fe;
+}
+
+
+.modular-text img {
+  box-shadow: 0px 0px !important;
+}
+
+
+
+
+/** HERO RELATED **/
+/** Disables pulsing hero arrow that Hadron adds as well as making it smaller overall. **/
+.pulse {
+   display: none !important;
+}
+.hero {
+    padding-top: 3.8em !important;
+    padding-bottom: 1rem !important;
+    box-shadow: 0px 10px 25px rgba(90, 90, 90, 0.2)
+}
+.header-fixed .hero {
+    background-position: 50% 33%;
+}
+
+
+
+
+/** Reduce the large default .section padding **/
+#start > .section {
+    padding-block: clamp(1rem, 1vw, 1rem);
+}
+
+
+
+
+/** FOOTER **/
+#footer {
+    background-color: #d1d1d1 !important;
+}
+
+
+
+
+/** Side-by-side columns **/
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+}
+
+@media (max-width: 840px) {
+  .two-col {
+    grid-template-columns: 1fr; /* will show one column stacked on mobile devices */
+  }
+}
+
+
+
+
+/** "Inzendingen" related **/
+.inzendingen-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+.inzendingen-card {
+    flex: 1 1 220px;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--q2-border-color, #d9d9d9);
+    border-radius: 0.5rem;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+.inzendingen-card:hover,
+.inzendingen-card:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+
+.inzendingen-year {
+    margin: 2rem 0 1rem;
+}
+
+
+.inzendingen-type {
+    margin: 1.5rem 0 0.75rem;
+    font-size: 1.2rem;
+}

@@ -1,20 +1,19 @@
-name: 'Ewoud Fotografie Overrides'
-slug: 'ewoudfotografie'
+name: 'Hadron Ewbree Changes'
+slug: 'hadron-ewbree-changes'
 type: theme
 version: 1.0.0
-description: 'Site-specific overrides for Hadron: light-only appearance, no theme toggle, bright active nav item, and external menu links opening in a new tab.'
+description: 'Child theme of Hadron: light-only appearance, no theme toggle, bright active nav item, and external menu links opening in a new tab.'
 icon: sliders
 author:
   name: 'Ewoud Willem den Breeijen'
   email: contact@ewoudfotografie.nl
-  url: 'https://ewoudfotografie.nl'
 keywords: hadron, quark2, overrides, customization
 license: MIT
 
 dependencies:
-  - { name: grav, version: '>=2.0.0' }
-  - { name: quark2, version: '>=1.0.0' }
-  - { name: hadron, version: '>=3.0.0' }
+  - { name: grav, version: '2.2.48' }
+  - { name: quark2, version: '1.1.33' }
+  - { name: hadron, version: '3.0.0' }
 
 form:
   validation: loose
@@ -45,6 +44,32 @@ form:
               label: THEME.APPEARANCE.ACCENT_COLOR.LABEL
               help: THEME.APPEARANCE.ACCENT_COLOR.HELP
               default: '#242424'
+
+            layout_section:
+              type: section
+              title: THEME.APPEARANCE.LAYOUT.TITLE
+            full-width:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            page-width:
+              type: number
+              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              size: small
+              append: px
+              default: 1500
+              validate:
+                type: number
+                min: 800
+                max: 3600
 
             branding_section:
               type: section
@@ -121,6 +146,17 @@ form:
               type: toggle
               label: THEME.APPEARANCE.HEADER.HEADER_TRANSPARENT.LABEL
               help: THEME.APPEARANCE.HEADER.HEADER_TRANSPARENT.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            navbar-stacked:
+              type: toggle
+              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
+              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
               highlight: 0
               default: 0
               options:

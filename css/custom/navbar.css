@@ -14,6 +14,29 @@
     font-style: normal;
     font-weight: 300;
 }
+/* Logo and title above the menu. Only applied when the "Logo and title above menu" theme option is on (the logo partial outputs .navbar-stacked-marker) */
+.navbar:has(.navbar-stacked-marker) {
+    flex-direction: column; /* Stacks items vertically */
+    align-items: center; /* Then centers them */
+    width: 100%;
+}
+.navbar:has(.navbar-stacked-marker) .navbar-section {
+    flex: none !important;
+}
+.navbar:has(.navbar-stacked-marker) .desktop-menu {
+    flex: none;
+    justify-content: center;
+}
+.navbar:has(.navbar-stacked-marker) .navbar-brand {
+    flex-direction: column;
+    align-items: center;
+}
+.navbar:has(.navbar-stacked-marker) .navbar-brand img {
+    height: 100px; /* Sets the logo height */
+}
+.navbar:has(.navbar-stacked-marker) .title {
+    order: -1;
+}
 body #header {
     padding: 0.3rem !important;
 }
