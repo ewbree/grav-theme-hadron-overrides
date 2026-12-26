@@ -60,7 +60,7 @@ body #header {
 }
 
 /* Removes the light/dark mode toggle in screen */
-/* .theme-toggle { display: none !important; } */
+.theme-toggle { display: none !important; }
 
 
 #header a {
