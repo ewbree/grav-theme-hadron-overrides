@@ -105,5 +105,11 @@ automatically shadow the same paths in Hadron and Quark 2.
   `templates/shortcodes/README.md` for the registration steps.
 - Security: the shortcode content is rendered unescaped (`|raw`) so editors can write HTML.
   Only trusted users should have page-edit rights. Documented in the shortcode templates.
+- Security (not fixed here, lives in Hadron): Hadron's `[h5p]` shortcode
+  (`shortcodes/H5PShortcode.php`) concatenates the `h5pembedrootpath` setting, the `id` and
+  the `url` parameter into the iframe `src` without escaping, and accepts non-HTTP URLs.
+  Editors and admins can inject attribute-breaking or `javascript:` values. This theme does
+  not alter Hadron's code, so only trusted editors and admins should use the H5P shortcode
+  until Hadron fixes it upstream.
 - `js/theme-toggle.js` removes only the `quark2-theme` localStorage key on each load (to clear
   a saved dark preference). It does not touch other localStorage keys.
