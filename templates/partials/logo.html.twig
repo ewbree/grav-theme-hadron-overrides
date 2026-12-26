@@ -18,8 +18,11 @@
 {% set logo_file = logo_first.path|default(null) %}
 {% set title = config.site.slug ?  config.site.slug : config.site.title %}
 {% set monochrome = theme_var('monochrome-logo') ? 'invert-color' : '' %}
+{% set navbar_stacked = theme_var('navbar-stacked') %}
+{% set stacked = (navbar_stacked is null) ? true : navbar_stacked %}
 
 <a href="{{ home_url }}" class="navbar-brand" aria-label="{{ site.title }}" title="{{ site.title }}">
+    {% if stacked %}<span class="navbar-stacked-marker" hidden></span>{% endif %}
     {% if logo_file %}
         <img src="{{ url(logo_file) }}" alt="{{ site.title }}" class="{{ monochrome }}" />
         {% if not theme_var('hide_title') %}

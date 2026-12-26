@@ -284,6 +284,9 @@ THEME:
       HEADER_TRANSPARENT:
         LABEL: Transparent Header (hero)
         HELP: When enabled, the header will be transparent on hero pages
+      NAVBAR_STACKED:
+        LABEL: Logo and title above menu
+        HELP: When enabled, the logo and title are shown above the menu. When disabled, they are shown beside it.
     FOOTER:
       TITLE: Footer Settings
       STICKY_FOOTER:
