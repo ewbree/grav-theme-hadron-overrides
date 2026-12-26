@@ -17,7 +17,7 @@ page-width: 1500
 header-fixed: true
 header-animated: false
 header-transparent: false
-navbar-stacked: true
+navbar-stacked: false
 sticky-footer: true
 hide_title: false
 
