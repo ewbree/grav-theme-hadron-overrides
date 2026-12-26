@@ -103,3 +103,5 @@ automatically shadow the same paths in Hadron and Quark 2.
 - Shortcodes `[two_col]` and `[col side="left|right"]` are provided in `templates/shortcodes/`
   with `css/custom/two-col.css`. They require the shortcode-core plugin; see
   `templates/shortcodes/README.md` for the registration steps.
+- Security: the shortcode content is rendered unescaped (`|raw`) so editors can write HTML.
+  Only trusted users should have page-edit rights. Documented in the shortcode templates.
