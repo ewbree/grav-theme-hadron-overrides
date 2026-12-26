@@ -130,6 +130,8 @@ features are not listed here.
   admins can inject attribute-breaking or `javascript:` values. This theme does not alter
   Hadron's code, so only trusted editors and admins should use the H5P shortcode until Hadron
   fixes it upstream.
+- **H5P embed URL accepts HTTP (intentional):** the `h5pembedrootpath` setting allows both
+  `http://` and `https://` addresses. No HTTPS-only restriction is applied, on purpose.
 - **Fixed in this theme:** the `col` shortcode only accepts `left` or `right`; oembed links only
   accept `http(s)` URLs; table cell style parsing no longer throws on a missing `style`
   attribute; a clear error is thrown if the Hadron parent theme is missing.
