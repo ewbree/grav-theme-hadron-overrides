@@ -8,11 +8,11 @@ need to be modified, so GPM updates for those themes stay clean.
 
 | Change | Where |
 | --- | --- |
-| Light mode only; old saved dark preference ignored | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-changes.yaml` |
-| Appearance toggle removed from navbar and mobile menu | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
+| Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-changes.yaml` + blueprint default `light` |
+| Appearance toggle hidden from navbar and mobile menu (intentional, to return later) | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
 | No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from commit `7ae3656`) |
 | Active navbar item gets a white pill instead of the dark one | `css/custom/navbar.css` |
-| External menu links (Contact → socials) open in a new tab | `templates/macros/macros.html.twig` |
+| External menu links (Contact → socials) open in a new tab (intentional) | `templates/macros/macros.html.twig` |
 
 ## Install
 
@@ -41,7 +41,8 @@ cp user/config/themes/hadron.yaml user/config/themes/hadron-ewbree-changes.yaml
 
 The copied file normally contains only settings (no `streams:` key — that lives in the
 theme's own `hadron-ewbree-changes.yaml` and must stay there). If you never changed a setting, there
-is nothing to copy for it.
+is nothing to copy for it. Note that `theme-mode` is forced to light by this theme regardless of
+any copied value.
 
 Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear-cache`) and
 hard-refresh the site.
@@ -83,16 +84,17 @@ automatically shadow the same paths in Hadron and Quark 2.
   `user/themes/quark2/templates/` into the same path here. The empty
   `partials/theme-toggle.html.twig` is an example of exactly that fix.
 - `templates/macros/macros.html.twig` and `templates/partials/logo.html.twig` are copies of
-  Hadron's upstream files with small additions: external menu links opening in a new tab,
-  and the site-title fallback when no logo is set (commit `7ae3656`). The logo fallback uses
-  `theme_var('hide_title')` instead of the commit's `config.theme.hide_title`, so the Hide
-  Title option actually takes effect. After a Hadron update, diff them against
-  `user/themes/hadron/templates/` and re-apply those additions if the upstream files changed.
+  Hadron's upstream files with additions: external menu links opening in a new tab
+  (intentional), and the site-title fallback when no logo is set (commit `7ae3656`). The
+  logo fallback uses `theme_var('hide_title')` instead of the commit's
+  `config.theme.hide_title`, so the Hide Title option actually takes effect. After a Hadron
+  update, diff them against `user/themes/hadron/templates/` and re-apply those additions if
+  the upstream files changed.
 - `languages/en.yaml` is copied from Hadron so the theme settings
   labels resolve in Admin. Without them, the blueprint tabs and fields fall back to
   "Title"/"Label" placeholders.
 - Page width: set `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance → Layout. `css/custom.css` applies it through the `--page-width` variable, which the PHP class sets.
-- `js/hadron.js` is loaded on every page by `hadron-ewbree-changes.php`. It fixes header scroll and parallax behaviour as well as mobile menu.
+- `js/hadron.js` is loaded on every page by `hadron-ewbree-changes.php`. It fixes header scroll and parallax behaviour as well as the mobile menu. Removing it breaks the mobile menu. Leave it in place. Needs testing later for possible duplication with Hadron's own scripts.
 - The language switcher is disabled in `hadron-ewbree-changes.yaml` because the site is
   monolingual (matching the previous Hadron setup). If you add a language later, enable it
   under Theme Settings → Features; the translations are now present.
