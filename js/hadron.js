@@ -73,7 +73,12 @@ class ResponsiveTable {
         return tableHeaderTextArr;
     }
     rewriteStyleAttribute(cell) {
-        const styleAttr = cell.getAttribute("style").split(": ")[1].split(";")[0];
+        const style = cell.getAttribute("style");
+        if (!style || !style.includes(": ")) {
+            cell.setAttribute("style", "");
+            return;
+        }
+        const styleAttr = style.split(": ")[1].split(";")[0];
         if (styleAttr)
             cell.setAttribute("data-text-align", styleAttr);
         cell.setAttribute("style", "");
