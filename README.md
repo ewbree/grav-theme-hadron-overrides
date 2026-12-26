@@ -93,9 +93,11 @@ automatically shadow the same paths in Hadron and Quark 2.
   "Title"/"Label" placeholders.
 - Page width: set `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance → Layout. `css/custom.css` applies it through the `--page-width` variable, which the PHP class sets.
 - `js/hadron.js` is loaded on every page by `hadron-ewbree-changes.php`. It fixes header scroll and parallax behaviour as well as mobile menu.
-- `css/afvv/` holds the AFVV stylesheets (`navbar`, `homepage`, `contact`, `images`, `featured`, `fonts`) as a reference set. Import the ones you want into `css/custom.css`; they are not active by default.
 - The language switcher is disabled in `hadron-ewbree-changes.yaml` because the site is
   monolingual (matching the previous Hadron setup). If you add a language later, enable it
   under Theme Settings → Features; the translations are now present.
 - `css/custom.css` and `css/custom/*.css` were copied from the live Hadron theme as they
   were on 2026-11-19. From now on, edit them here instead.
+- Shortcodes `[two_col]` and `[col side="left|right"]` are provided in `templates/shortcodes/`
+  with `css/custom/two-col.css`. They require the shortcode-core plugin; see
+  `templates/shortcodes/README.md` for the registration steps.

@@ -11,9 +11,9 @@ keywords: hadron, quark2, overrides, customization
 license: MIT
 
 dependencies:
-  - { name: grav, version: '2.2.48' }
-  - { name: quark2, version: '1.1.33' }
-  - { name: hadron, version: '3.0.0' }
+  - { name: grav, version: '>=2.0.0' }
+  - { name: quark2, version: '>=1.0.0' }
+  - { name: hadron, version: '>=3.0.0' }
 
 form:
   validation: loose
@@ -33,11 +33,9 @@ form:
               label: THEME.APPEARANCE.THEME_MODE.LABEL
               help: THEME.APPEARANCE.THEME_MODE.HELP
               size: small
-              default: auto
+              default: light
               options:
-                auto: THEME.APPEARANCE.THEME_MODE.OPTIONS.AUTO
                 light: THEME.APPEARANCE.THEME_MODE.OPTIONS.LIGHT
-                dark: THEME.APPEARANCE.THEME_MODE.OPTIONS.DARK
 
             accent-color:
               type: colorpicker
@@ -281,8 +279,8 @@ form:
             langswitcher.enable:
               type: toggle
               label: THEME.FEATURES.LANG_SWITCHER.ENABLE.LABEL
-              highlight: 1
-              default: 1
+              highlight: 0
+              default: 0
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
