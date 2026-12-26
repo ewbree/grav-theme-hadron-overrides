@@ -327,11 +327,3 @@ form:
               description: THEME.FEATURES.H5P.EMBED_URL.DESCRIPTION
               validate:
                 type: URL
-
-        custom:
-          type: tab
-          title: Custom
-          fields:
-            nothing:
-              type: section
-              title: No custom settings created yet.
