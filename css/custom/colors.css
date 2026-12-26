@@ -1,0 +1,11 @@
+
+/* Color overrides that depend on the Colors settings in Theme Settings → Appearance → Colors
+ * (background color now; accent color to follow). Keep admin-driven color CSS here. */
+html {
+    background-color: var(--page-bg, #eaeaea);
+}
+
+/* Disables the background on body wrappers such as comments or cards template */
+#body-wrapper, #footer {
+    background: transparent;
+}

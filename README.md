@@ -83,6 +83,7 @@ features are not listed here.
   `.navbar:has(.navbar-stacked-marker)` rules in `css/custom/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
   → Layout. `css/custom.css` applies it through the `--page-width` variable set by the PHP class.
+- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-changes.php`) and the accent color. `css/custom/colors.css` holds the CSS that depends on these settings, so it's the place for admin-driven color overrides.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/custom/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.

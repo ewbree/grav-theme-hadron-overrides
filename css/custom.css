@@ -1,5 +1,6 @@
 
 @import "./custom/fonts.css";
+@import "./custom/colors.css";
 @import "./custom/two-col.css";
 @import "./custom/homepage.css";
 @import "./custom/navbar.css";
@@ -15,14 +16,9 @@
     max-width: var(--page-width, 1500px) !important;
 }
 
-html {
-    background-color: var(--page-bg, #eaeaea);
-}
 
-#body-wrapper,
-#footer {
-    background: transparent;
-}
+
+
 
 body {
     background-color: transparent;
@@ -63,13 +59,6 @@ a:hover {
 a:active {
   text-decoration: underline;
 }
-
-/* :root[data-theme=light] {
-  --q2-link: #0645ad;
-}
-:root[data-theme=dark] {
-  --q2-link: #6ea8fe;
-} */
 
 .modular-text img {
   box-shadow: 0px 0px !important;
