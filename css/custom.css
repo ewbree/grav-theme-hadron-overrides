@@ -19,6 +19,11 @@ html {
     background-color: var(--page-bg, #eaeaea);
 }
 
+#body-wrapper,
+#footer {
+    background: transparent;
+}
+
 body {
     background-color: transparent;
     animation: fadeIn 0.25s ease-out both;
