@@ -93,6 +93,10 @@ features are not listed here.
   The fallback uses `theme_var('hide_title')` so the Hide Title option works.
 - **External menu links open in a new tab:** `templates/macros/macros.html.twig`. Intentional.
 - **Navbar active item:** white pill instead of the dark one (`css/custom/navbar.css`).
+- **Stacked navbar (addition, not in Hadron `main`):** Theme Settings → Appearance → Header →
+  "Logo and title above menu". When on, the logo and title sit above the menu instead of beside
+  it. Handled in `templates/partials/logo.html.twig` (`navbar-stacked-marker`) and styled by the
+  `.navbar:has(.navbar-stacked-marker)` rules in `css/custom/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
   → Layout. `css/custom.css` applies it through the `--page-width` variable set by the PHP class.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
