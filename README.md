@@ -11,8 +11,9 @@ need to be modified, so GPM updates for those themes stay clean.
 | Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-changes.yaml` + blueprint default `light` |
 | Appearance toggle hidden from navbar and mobile menu (intentional, to return later) | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
 | No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from commit `7ae3656`) |
-| Active navbar item gets a white pill instead of the dark one | `css/custom/navbar.css` |
-| External menu links (Contact → socials) open in a new tab (intentional) | `templates/macros/macros.html.twig` |
+| Active navbar item gets a white pill instead of the dark one. Should become a toggle later | `css/custom/navbar.css` |
+| External menu links (Contact → socials) open in a new tab (intentional, make it a toggle later.) | `templates/macros/macros.html.twig` |
+
 
 ## Install
 
@@ -29,6 +30,7 @@ Then either:
 - Admin → Themes → **Hadron Ewbree Changes** → Activate, or
 - set `system.pages.theme: hadron-ewbree-changes` in `user/config/system.yaml`.
 
+
 ### Carry over your existing theme settings
 
 Theme settings are stored per theme, so Hadron's settings do not follow automatically. If
@@ -44,25 +46,8 @@ theme's own `hadron-ewbree-changes.yaml` and must stay there). If you never chan
 is nothing to copy for it. Note that `theme-mode` is forced to light by this theme regardless of
 any copied value.
 
-Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear-cache`) and
-hard-refresh the site.
+Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear-cache`) and hard-refresh the site (CTRL + F5).
 
-### Clean up the old edits in Hadron
-
-The live site currently carries its customisations inside `user/themes/hadron/`. Once the
-new theme is active and verified, remove them so Hadron updates are clean:
-
-- `user/themes/hadron/css/custom.css` (Hadron does not ship this file)
-- `user/themes/hadron/css/custom/` (homepage.css, navbar.css, contact.css, images.css,
-  featured.css)
-
-Do this **after** activating `hadron-ewbree-changes`, so the site never loses its styling. If any
-other files were added to `user/themes/hadron/` (extra templates, shortcodes, languages),
-move them into the matching path here too.
-
-If you also patched `user/themes/hadron/templates/partials/logo.html.twig` for the site-title
-fallback, there is nothing to remove: the copy here shadows it. Leave it as-is, or restore it
-during the next Hadron update.
 
 ## How the inheritance works
 
@@ -74,9 +59,8 @@ Two pieces make a grandchild theme work:
 2. `hadron-ewbree-changes.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
    Twig namespace. Hadron's own `onTwigLoader()` already exposes Quark 2 as `@quark2`.
 
-Because `theme://` is searched child-first, `theme://css/custom.css`,
-`theme://js/theme-toggle.js`, `templates/macros/macros.html.twig`, etc. in this theme
-automatically shadow the same paths in Hadron and Quark 2.
+Because `theme://` is searched child-first, `theme://css/custom.css`, `theme://js/theme-toggle.js`, `templates/macros/macros.html.twig`, etc. in this theme automatically shadow the same paths in Hadron and Quark 2.
+
 
 ## What this theme adds
 
@@ -114,15 +98,14 @@ features are not listed here.
 - **Language switcher off:** disabled in `hadron-ewbree-changes.yaml` because the site is
   monolingual. If you add a language later, enable it under Theme Settings → Features.
 
+
 ## Notes
 
 - If a Quark 2 partial is ever reported as "not defined", copy that single file from
-  `user/themes/quark2/templates/` into the same path here. The empty
-  `partials/theme-toggle.html.twig` is an example of exactly that fix.
-- `templates/macros/macros.html.twig` and `templates/partials/logo.html.twig` are copies of
-  Hadron's upstream files. After a Hadron update, diff them against
-  `user/themes/hadron/templates/` and re-apply the additions listed above if the upstream
-  files changed.
+  `user/themes/quark2/templates/` into the same path here. The empty `partials/theme-toggle.html.twig` is an example of exactly that fix.
+- `templates/macros/macros.html.twig` and `templates/partials/logo.html.twig` are copies of Hadron's upstream files.
+  After a Hadron update, diff them against `user/themes/hadron/templates/` and re-apply the additions above if the upstream files changed.
+
 
 ## Security
 
