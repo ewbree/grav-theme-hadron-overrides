@@ -101,8 +101,8 @@ features are not listed here.
 
 ## Notes
 
-- If a Quark 2 partial is ever reported as "not defined", copy that single file from
-  `user/themes/quark2/templates/` into the same path here. The empty `partials/theme-toggle.html.twig` is an example of exactly that fix.
+- If a Quark 2 partial is ever reported as "not defined", copy that single file from `user/themes/quark2/templates/` into the same path here.
+  The empty `partials/theme-toggle.html.twig` is an example of exactly that fix.
 - `templates/macros/macros.html.twig` and `templates/partials/logo.html.twig` are copies of Hadron's upstream files.
   After a Hadron update, diff them against `user/themes/hadron/templates/` and re-apply the additions above if the upstream files changed.
 
