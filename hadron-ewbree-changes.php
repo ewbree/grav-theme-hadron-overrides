@@ -28,6 +28,9 @@ class HadronEwbreeChanges extends Hadron
 
         // Expose Hadron's templates as the @hadron namespace.
         $parentThemePath = Grav::instance()['locator']->findResource('themes://hadron');
+        if ($parentThemePath === false) {
+            throw new \RuntimeException('Hadron Ewbree Changes requires the Hadron theme to be installed in user/themes/hadron.');
+        }
         $this->grav['twig']->addPath($parentThemePath . DIRECTORY_SEPARATOR . 'templates', 'hadron');
     }
 
