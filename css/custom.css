@@ -15,9 +15,9 @@
     max-width: var(--page-width, 1500px) !important;
 }
 
-/* html {
-    background-color: #eaeaea;
-} */
+html {
+    background-color: var(--page-bg, #eaeaea);
+}
 
 body {
     background-color: transparent;

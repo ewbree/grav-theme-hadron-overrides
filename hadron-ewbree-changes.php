@@ -40,7 +40,12 @@ class HadronEwbreeChanges extends Hadron
         $pageWidth = (int) $this->config->get('theme.page-width', 1500);
         $width = ($fullWidth || $pageWidth <= 0) ? '100%' : $pageWidth . 'px';
 
-        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; }');
+        $background = (string) $this->config->get('theme.background-color', '#eaeaea');
+        if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $background)) {
+            $background = '#eaeaea';
+        }
+
+        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . '; }');
         $this->grav['assets']->add('theme://js/hadron.js');
     }
 }
