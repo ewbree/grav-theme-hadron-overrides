@@ -45,6 +45,32 @@ form:
               help: THEME.APPEARANCE.ACCENT_COLOR.HELP
               default: '#242424'
 
+            layout_section:
+              type: section
+              title: THEME.APPEARANCE.LAYOUT.TITLE
+            full-width:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            page-width:
+              type: number
+              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              size: small
+              append: px
+              default: 1500
+              validate:
+                type: number
+                min: 800
+                max: 3600
+
             branding_section:
               type: section
               title: THEME.APPEARANCE.BRANDING.TITLE

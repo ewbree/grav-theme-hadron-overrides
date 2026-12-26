@@ -88,9 +88,12 @@ automatically shadow the same paths in Hadron and Quark 2.
   `theme_var('hide_title')` instead of the commit's `config.theme.hide_title`, so the Hide
   Title option actually takes effect. After a Hadron update, diff them against
   `user/themes/hadron/templates/` and re-apply those additions if the upstream files changed.
-- `languages/en.yaml` and `languages/de.yaml` are copied from Hadron so the theme settings
+- `languages/en.yaml` is copied from Hadron so the theme settings
   labels resolve in Admin. Without them, the blueprint tabs and fields fall back to
   "Title"/"Label" placeholders.
+- Page width: set `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance → Layout. `css/custom.css` applies it through the `--page-width` variable, which the PHP class sets.
+- `js/hadron.js` is loaded on every page by `hadron-ewbree-changes.php`. It fixes header scroll and parallax behaviour as well as mobile menu.
+- `css/afvv/` holds the AFVV stylesheets (`navbar`, `homepage`, `contact`, `images`, `featured`, `fonts`) as a reference set. Import the ones you want into `css/custom.css`; they are not active by default.
 - The language switcher is disabled in `hadron-ewbree-changes.yaml` because the site is
   monolingual (matching the previous Hadron setup). If you add a language later, enable it
   under Theme Settings → Features; the translations are now present.
