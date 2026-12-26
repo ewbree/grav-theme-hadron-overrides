@@ -15,9 +15,9 @@
     max-width: var(--page-width, 1500px) !important;
 }
 
-html {
+/* html {
     background-color: #eaeaea;
-}
+} */
 
 body {
     background-color: transparent;
@@ -86,6 +86,6 @@ a:active {
 
 
 /** FOOTER **/
-#footer {
+/* #footer {
     background-color: #d1d1d1 !important;
-}
+} */
