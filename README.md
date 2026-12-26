@@ -105,3 +105,5 @@ automatically shadow the same paths in Hadron and Quark 2.
   `templates/shortcodes/README.md` for the registration steps.
 - Security: the shortcode content is rendered unescaped (`|raw`) so editors can write HTML.
   Only trusted users should have page-edit rights. Documented in the shortcode templates.
+- `js/theme-toggle.js` removes only the `quark2-theme` localStorage key on each load (to clear
+  a saved dark preference). It does not touch other localStorage keys.
