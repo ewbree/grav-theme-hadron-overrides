@@ -5,14 +5,14 @@ namespace Grav\Theme;
 use Grav\Common\Grav;
 
 /**
- * Site-specific child theme of Hadron (which itself extends Quark 2).
+ * Child theme of Hadron (which itself extends Quark 2).
  *
  * This theme only exists to hold overrides. It does not re-implement Hadron:
- * the `streams` setting in ewoudfotografie.yaml makes `theme://` fall through to Hadron
+ * the `streams` setting in hadron-ewbree-changes.yaml makes `theme://` fall through to Hadron
  * and Quark 2, and this class exposes Hadron's templates as the `@hadron`
  * Twig namespace (Hadron's own onTwigLoader() does the same for `@quark2`).
  */
-class Ewoudfotografie extends Hadron
+class HadronEwbreeChanges extends Hadron
 {
     public static function getSubscribedEvents()
     {

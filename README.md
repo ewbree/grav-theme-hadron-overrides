@@ -1,7 +1,6 @@
-# Ewoud Fotografie Overrides (Grav child theme of Hadron)
+# Hadron Ewbree Changes (Grav child theme of Hadron)
 
-Site-specific overrides for [ewoudfotografie.nl](https://ewoudfotografie.nl), built as a
-child theme of [Hadron](https://github.com/Crabston/grav-theme-hadron) (which is itself a
+Overrides built as a child theme of [Hadron](https://github.com/Crabston/grav-theme-hadron) (which is itself a
 child theme of Quark 2). No files inside `user/themes/hadron/` or `user/themes/quark2/`
 need to be modified, so GPM updates for those themes stay clean.
 
@@ -9,7 +8,7 @@ need to be modified, so GPM updates for those themes stay clean.
 
 | Change | Where |
 | --- | --- |
-| Light mode only; old saved dark preference ignored | `js/theme-toggle.js` + `theme-mode: light` in `ewoudfotografie.yaml` |
+| Light mode only; old saved dark preference ignored | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-changes.yaml` |
 | Appearance toggle removed from navbar and mobile menu | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
 | No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from commit `7ae3656`) |
 | Active navbar item gets a white pill instead of the dark one | `css/custom/navbar.css` |
@@ -17,18 +16,18 @@ need to be modified, so GPM updates for those themes stay clean.
 
 ## Install
 
-The theme folder must be named `ewoudfotografie` (the slug in `blueprints.yaml` and the
-class name `Ewoudfotografie` in `ewoudfotografie.php` must match it).
+The theme folder must be named `hadron-ewbree-changes` (the slug in `blueprints.yaml` and the
+class name `HadronEwbreeChanges` in `hadron-ewbree-changes.php` must match it).
 
 ```bash
 cd /path/to/grav
-git clone <this-repo> user/themes/ewoudfotografie
+git clone <this-repo> user/themes/hadron-ewbree-changes
 ```
 
 Then either:
 
-- Admin → Themes → **Ewoud Fotografie Overrides** → Activate, or
-- set `system.pages.theme: ewoudfotografie` in `user/config/system.yaml`.
+- Admin → Themes → **Hadron Ewbree Changes** → Activate, or
+- set `system.pages.theme: hadron-ewbree-changes` in `user/config/system.yaml`.
 
 ### Carry over your existing theme settings
 
@@ -37,11 +36,11 @@ Theme settings are stored per theme, so Hadron's settings do not follow automati
 and any custom menu items come with you:
 
 ```bash
-cp user/config/themes/hadron.yaml user/config/themes/ewoudfotografie.yaml
+cp user/config/themes/hadron.yaml user/config/themes/hadron-ewbree-changes.yaml
 ```
 
 The copied file normally contains only settings (no `streams:` key — that lives in the
-theme's own `ewoudfotografie.yaml` and must stay there). If you never changed a setting, there
+theme's own `hadron-ewbree-changes.yaml` and must stay there). If you never changed a setting, there
 is nothing to copy for it.
 
 Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear-cache`) and
@@ -56,7 +55,7 @@ new theme is active and verified, remove them so Hadron updates are clean:
 - `user/themes/hadron/css/custom/` (homepage.css, navbar.css, contact.css, images.css,
   featured.css)
 
-Do this **after** activating `ewoudfotografie`, so the site never loses its styling. If any
+Do this **after** activating `hadron-ewbree-changes`, so the site never loses its styling. If any
 other files were added to `user/themes/hadron/` (extra templates, shortcodes, languages),
 move them into the matching path here too.
 
@@ -68,10 +67,10 @@ during the next Hadron update.
 
 Two pieces make a grandchild theme work:
 
-1. `streams` in `ewoudfotografie.yaml` registers `theme://` with prefixes in order:
-   `user/themes/ewoudfotografie`, `user/themes/hadron`, `user/themes/quark2`.
+1. `streams` in `hadron-ewbree-changes.yaml` registers `theme://` with prefixes in order:
+   `user/themes/hadron-ewbree-changes`, `user/themes/hadron`, `user/themes/quark2`.
    This is what lets plain includes and asset URLs fall through two levels.
-2. `ewoudfotografie.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
+2. `hadron-ewbree-changes.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
    Twig namespace. Hadron's own `onTwigLoader()` already exposes Quark 2 as `@quark2`.
 
 Because `theme://` is searched child-first, `theme://css/custom.css`,
@@ -92,7 +91,7 @@ automatically shadow the same paths in Hadron and Quark 2.
 - `languages/en.yaml` and `languages/de.yaml` are copied from Hadron so the theme settings
   labels resolve in Admin. Without them, the blueprint tabs and fields fall back to
   "Title"/"Label" placeholders.
-- The language switcher is disabled in `ewoudfotografie.yaml` because the site is
+- The language switcher is disabled in `hadron-ewbree-changes.yaml` because the site is
   monolingual (matching the previous Hadron setup). If you add a language later, enable it
   under Theme Settings → Features; the translations are now present.
 - `css/custom.css` and `css/custom/*.css` were copied from the live Hadron theme as they

@@ -1,13 +1,12 @@
-name: 'Ewoud Fotografie Overrides'
-slug: 'ewoudfotografie'
+name: 'Hadron Ewbree Changes'
+slug: 'hadron-ewbree-changes'
 type: theme
 version: 1.0.0
-description: 'Site-specific overrides for Hadron: light-only appearance, no theme toggle, bright active nav item, and external menu links opening in a new tab.'
+description: 'Child theme of Hadron: light-only appearance, no theme toggle, bright active nav item, and external menu links opening in a new tab.'
 icon: sliders
 author:
   name: 'Ewoud Willem den Breeijen'
   email: contact@ewoudfotografie.nl
-  url: 'https://ewoudfotografie.nl'
 keywords: hadron, quark2, overrides, customization
 license: MIT
 
