@@ -1,0 +1,18 @@
+/** Side-by-side columns **/
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8rem;
+}
+
+@media (max-width: 840px) {
+  .two-col {
+    grid-template-columns: 1fr; /* will show one column stacked on mobile devices */
+  }
+}
+
+.two-col .col img {
+  width: 360px;
+  height: 192px;
+  align-items: center;
+}

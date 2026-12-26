@@ -1,5 +1,6 @@
 
 @import "./custom/fonts.css";
+@import "./custom/two-col.css";
 @import "./custom/homepage.css";
 @import "./custom/navbar.css";
 @import "./custom/contact.css";
@@ -8,18 +9,27 @@
 /*@import "./custom/return-to-top.css";*/
 
 
+/** GLOBAL **/
+/* Entire webpage max width (set in Theme Settings → Appearance → Layout) */
+.container {
+    max-width: var(--page-width, 1500px) !important;
+}
+
 html {
     background-color: #eaeaea;
 }
+
 body {
     background-color: transparent;
     animation: fadeIn 0.25s ease-out both;
     opacity: 0;
 }
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to   { opacity: 1; }
 }
+
 /* Adheres to browsers preferring no motion for user with vestibular motion disorders */
 @media (prefers-reduced-motion: reduce) {
     body {
@@ -29,10 +39,6 @@ body {
 }
 
 
-/* Entire webpage max width (set in Theme Settings → Appearance → Layout) */
-.container {
-    max-width: var(--page-width, 1500px) !important;
-}
 /* Reduce the large default .section padding */
 #start > .section {
     padding-block: clamp(1rem, 1vw, 1rem);
