@@ -1,0 +1,29 @@
+# 0002 Design deviations
+
+Status: Living · Date: 2026-12-28
+
+Where this theme alters Hadron. Items are numbered and kept. When one is resolved, mark it Done instead of deleting it.
+
+Status values: **Open**, **Done**, **By design**.
+
+| # | Item | Status | Action |
+| --- | --- | --- | --- |
+| 1 | Light-only mode: forced light, toggle hidden | Open | Restore Hadron's theme mode and appearance toggle. Remove the forced light in `js/theme-toggle.js`, `theme-mode: light` in `hadron-ewbree-changes.yaml`, the blueprint default, the empty toggle partial and the `.theme-toggle` rule. |
+| 2 | External menu links open in a new tab | Open | Make it an admin toggle, off by default (Hadron's behavior). |
+| 3 | Navbar active item is a white pill | Open | Make it an admin toggle, off by default (Hadron's active style). |
+| 4 | Logo falls back to the site title | By design | Nobody would use Grav's default logo on a production site. |
+| 5 | Footer and navbar background colors | Open | Restore Hadron's look by default and make them changeable in Admin (Colors section). The overrides are commented out in `css/custom.css` and `css/custom/navbar.css`. |
+| 6 | Duplicate CSS copied from Hadron (2026-11-19) | Open | Check `css/custom.css` and `css/custom/*.css` against live Hadron and list the overlapping rules. |
+| 7 | Page width default 1500px | Open, outside `adr` | Adds to Hadron, but Hadron's container is 1200px. Change the default to 1200px on a new branch, not on `adr`. |
+| 8 | Hardcoded colors (see below) | Open | Turn into settings or Hadron variables where they should follow the theme. |
+| 9 | Site-specific CSS in the theme (contact, featured and similar) | Open | Move out of the theme, as these belong to one website rather than the theme. |
+
+## 8. Hardcoded colors
+
+These are not settings yet:
+
+- `css/custom/navbar.css`: navbar title `black`, active item `#ffffff` with `#242424` text, header links `black`, dropdown background `#c9c9c9`.
+- `css/custom/contact.css`: contact button white on `#BB1C17`.
+- `css/custom/featured.css` and `css/custom/homepage.css`: tile backgrounds `white`, text `black`.
+
+Links are not hardcoded any more. They follow the accent color.
