@@ -16,7 +16,7 @@ Status values: **Open**, **Done**, **By design**.
 | 6 | Duplicate CSS copied from Hadron (2026-11-19) | Open | Check `css/custom.css` and `css/custom/*.css` against live Hadron and list the overlapping rules. |
 | 7 | Page width default 1500px | Open, outside `adr` | Adds to Hadron, but Hadron's container is 1200px. Change the default to 1200px on a new branch, not on `adr`. |
 | 8 | Hardcoded colors (see below) | Open | Turn into settings or Hadron variables where they should follow the theme. |
-| 9 | Site-specific CSS in the theme: `css/custom/navbar.css`, `contact.css`, `featured.css` | Open | These belong to one website, not the theme. Owner to decide how to remove, alter or allow each as an exception. `navbar.css` also holds the stacked navbar addition, so it can't simply be deleted. |
+| 9 | Site-specific CSS in the theme: `css/custom/contact.css`, `featured.css`, `homepage.css`, `images.css`, `navbar.css` | Open | These belong to one website, not the theme. Owner to decide how to remove, alter or allow each as an exception. `navbar.css` also holds the stacked navbar addition, so it can't simply be deleted. `two-col.css` is not listed: it styles the `[two_col]` shortcode, an addition by design. |
 
 ## 8. Hardcoded colors
 
