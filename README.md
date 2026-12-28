@@ -4,6 +4,8 @@ Overrides built as a child theme of [Hadron](https://github.com/Crabston/grav-th
 child theme of Quark 2). No files inside `user/themes/hadron/` or `user/themes/quark2/`
 need to be modified, so GPM updates for those themes stay clean.
 
+Decisions, deviations and security notes are in [docs/](docs/README.md).
+
 ## What it changes
 
 | Change | Where |
@@ -83,6 +85,7 @@ features are not listed here.
   `.navbar:has(.navbar-stacked-marker)` rules in `css/custom/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
   → Layout. `css/custom.css` applies it through the `--page-width` variable set by the PHP class.
+- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-changes.php`) and the accent color. `css/custom/colors.css` holds the CSS that depends on these settings, so it's the place for admin-driven color overrides.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/custom/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.
@@ -92,7 +95,7 @@ features are not listed here.
   duplication with Hadron's own scripts.
 - **Styling copied from Hadron:** `css/custom.css` and `css/custom/*.css` were copied from the
   live Hadron theme on 2026-11-19. They overlap with Hadron's rules. Edit them here from now on.
-  Colors are hardcoded and do not follow `accent-color` yet (to be fixed later).
+  Some colors are still hardcoded; see [docs/0002-design-deviations.md](docs/0002-design-deviations.md#8-hardcoded-colors).
 - **Language files:** `languages/en.yaml` is copied from Hadron so the theme settings labels
   resolve in Admin. Without it, the blueprint tabs and fields show "Title"/"Label" placeholders.
 - **Language switcher off:** disabled in `hadron-ewbree-changes.yaml` because the site is
@@ -109,16 +112,4 @@ features are not listed here.
 
 ## Security
 
-- **Shortcode content is unescaped (`|raw`)** in `templates/shortcodes/` so editors can write
-  HTML. Only trusted users should have page-edit rights. Documented in the shortcode templates.
-- **Hadron's `[h5p]` shortcode is unescaped (not fixed here, lives in Hadron):**
-  `shortcodes/H5PShortcode.php` concatenates the `h5pembedrootpath` setting, the `id` and the
-  `url` parameter into the iframe `src` without escaping, and accepts non-HTTP URLs. Editors and
-  admins can inject attribute-breaking or `javascript:` values. This theme does not alter
-  Hadron's code, so only trusted editors and admins should use the H5P shortcode until Hadron
-  fixes it upstream.
-- **H5P embed URL accepts HTTP (intentional):** the `h5pembedrootpath` setting allows both
-  `http://` and `https://` addresses. No HTTPS-only restriction is applied, on purpose.
-- **Fixed in this theme:** the `col` shortcode only accepts `left` or `right`; oembed links only
-  accept `http(s)` URLs; table cell style parsing no longer throws on a missing `style`
-  attribute; a clear error is thrown if the Hadron parent theme is missing.
+See [docs/9000-security.md](docs/9000-security.md).

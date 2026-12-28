@@ -1,7 +1,7 @@
 
 /* Entire navbar */
 .header-fixed #header {
-    background-color: #d1d1d1 !important;
+    /* background-color: #d1d1d1 !important; */
     box-shadow: 0px 8px 24px rgba(120, 120, 120, 0.3);
 }
 .navbar {

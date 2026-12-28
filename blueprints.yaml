@@ -37,6 +37,14 @@ form:
               options:
                 light: THEME.APPEARANCE.THEME_MODE.OPTIONS.LIGHT
 
+            colors_section:
+              type: section
+              title: THEME.APPEARANCE.COLORS.TITLE
+            background-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
+              default: '#eaeaea'
             accent-color:
               type: colorpicker
               label: THEME.APPEARANCE.ACCENT_COLOR.LABEL
