@@ -46,7 +46,7 @@ class HadronEwbreeAdditions extends Hadron
         }
 
         $navbarVar = '';
-        if ((bool) $this->config->get('theme.navbar-custom', false)) {
+        if ((bool) $this->config->get('theme.navbar-custom-color', false)) {
             $navbar = (string) $this->config->get('theme.navbar-color', '#d1d1d1');
             if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $navbar)) {
                 $navbar = '#d1d1d1';
