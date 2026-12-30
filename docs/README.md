@@ -27,3 +27,5 @@ Hadron leads. Defaults match Hadron unless a deviation is recorded.
 | [9000-security.md](adr/9000-security.md) | Accepted | Security |
 
 A major change that overrules a file takes the next free number from 9001 onwards.
+
+Practical findings that are not decisions (for example, what breaks the settings page) are in [notes.md](notes.md).

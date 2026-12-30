@@ -17,6 +17,19 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 | External menu links (Contact → socials) open in a new tab (intentional, make it a toggle later.) | `templates/macros/macros.html.twig` |
 
 
+## Additions tab
+
+Theme Settings has an **Additions** tab at the end, after Features. Anything this theme adds to or extends from Hadron goes there:
+
+- **Colors:** background color, navbar override and navbar color, footer override and footer color.
+- **Layout:** Full Width and Page Width.
+- **Header:** the "Logo and title above menu" toggle.
+
+Accent color and the other header and branding settings stay under Appearance, where Hadron has them. New settings for Hadron go in this tab.
+
+Toggles in this theme need `options` and `validate` in the blueprint, or the settings page breaks. See [docs/notes.md](docs/notes.md).
+
+
 ## Install
 
 The theme folder must be named `hadron-ewbree-additions` (the slug in `blueprints.yaml` and the
@@ -67,7 +80,7 @@ Two pieces make a grandchild theme work:
 ## What this theme adds
 
 Everything below is an addition or change this theme makes on top of Hadron. Hadron's own
-features are not listed here.
+features are not listed here. Settings this theme adds are in the Additions tab (see above).
 
 - **Light mode forced:** `js/theme-toggle.js` forces light on every page load and clears the
   `quark2-theme` localStorage key (only that key) so a saved dark preference cannot stick.
@@ -83,7 +96,7 @@ features are not listed here.
   "Logo and title above menu". When on, the logo and title sit above the menu instead of beside
   it. Handled in `templates/partials/logo.html.twig` (`navbar-stacked-marker`) and styled by the
   `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
-- **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
+- **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Additions
   → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
 - **Colors:** Theme Settings → Additions → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`) and the footer color (`--footer-bg`, default `#d1d1d1`, used only when Footer Override is on, default off). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
 - **Navbar color:** Theme Settings → Additions → Colors holds the Navbar Override toggle (default off) and the Navbar Color (`--navbar-bg`, default `#d1d1d1`). The navbar color is only applied when the override is on.
@@ -113,4 +126,4 @@ features are not listed here.
 
 ## Security
 
-See [docs/9000-security.md](docs/adr/9000-security.md).
+See [docs/adr/9000-security.md](docs/adr/9000-security.md).
