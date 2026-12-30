@@ -47,5 +47,6 @@ class HadronEwbreeChanges extends Hadron
 
         $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . '; }');
         $this->grav['assets']->add('theme://js/hadron.js');
+        $this->grav['assets']->addCss('theme://css/hadron-extended.css', 87);
     }
 }

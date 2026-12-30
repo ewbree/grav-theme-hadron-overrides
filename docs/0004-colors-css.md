@@ -8,7 +8,7 @@ CSS that depends on the Colors settings was spread across files, which made it h
 
 ## Decision
 
-`css/custom/colors.css` holds the CSS that depends on the Colors settings in Theme Settings → Appearance → Colors. It is imported from `css/custom.css`. Currently it holds the background color (`--page-bg`) and the rules that let it show through.
+`css/hadron-extended/colors.css` holds the CSS that depends on the Colors settings in Theme Settings → Appearance → Colors. It is imported from `css/hadron-extended.css`. Currently it holds the background color (`--page-bg`) and the rules that let it show through.
 
 ## Consequences
 

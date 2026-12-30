@@ -1,13 +1,13 @@
 
-@import "./custom/fonts.css";
-@import "./custom/colors.css";
-@import "./custom/two-col.css";
-@import "./custom/homepage.css";
-@import "./custom/navbar.css";
-@import "./custom/contact.css";
-@import "./custom/images.css";
-@import "./custom/featured.css";
-/*@import "./custom/return-to-top.css";*/
+@import "./hadron-extended/fonts.css";
+@import "./hadron-extended/colors.css";
+@import "./hadron-extended/two-col.css";
+@import "./hadron-extended/homepage.css";
+@import "./hadron-extended/navbar.css";
+@import "./hadron-extended/contact.css";
+@import "./hadron-extended/images.css";
+@import "./hadron-extended/featured.css";
+/*@import "./hadron-extended/return-to-top.css";*/
 
 
 /** GLOBAL **/
