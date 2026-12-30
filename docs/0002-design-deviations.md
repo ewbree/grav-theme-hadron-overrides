@@ -17,6 +17,7 @@ Status values: **Open**, **Done**, **By design**.
 | 7 | Page width default 1500px | Open, outside `adr` | Adds to Hadron, but Hadron's container is 1200px. Change the default to 1200px on a new branch, not on `adr`. |
 | 8 | Hardcoded colors (see below) | Open | Turn into settings or Hadron variables where they should follow the theme. |
 | 9 | Site-specific CSS in the theme: `css/hadron-ewbree-additions/contact.css`, `featured.css`, `homepage.css`, `images.css`, `navbar.css` | Open | These belong to one website, not the theme. Owner to decide how to remove, alter or allow each as an exception. `navbar.css` also holds the stacked navbar addition, so it can't simply be deleted. `two-col.css` is not listed: it styles the `[two_col]` shortcode, an addition by design. |
+| 10 | `!important` overrides of Hadron and Quark 2 rules | Open | On hold, for later. Replace with selectors that have enough specificity, so the overrides don't need `!important`. Known cases: `body #header` padding (`navbar.css`), `.hero` padding-top (`hadron-ewbree-additions.css`), `.container` max-width, and the `font-family` overrides on `body` and headings (`fonts.css`). |
 
 ## 8. Hardcoded colors
 
