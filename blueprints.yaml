@@ -45,12 +45,6 @@ form:
               label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
               help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
               default: '#eaeaea'
-            navbar-custom:
-              type: toggle
-              label: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM.LABEL
-              help: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM.HELP
-              highlight: 0
-              default: 0
             navbar-color:
               type: colorpicker
               label: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.LABEL
