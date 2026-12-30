@@ -17,7 +17,8 @@ html {
     --q2-nav-bg: var(--navbar-bg, rgba(255, 255, 255, 0.78));
 }
 
-/* Footer color from Theme Settings → Appearance → Colors (--footer-bg) */
+/* Footer color from Theme Settings → Appearance → Colors (--footer-bg, only set when Footer Override is on).
+ * Without the override the footer keeps Quark 2's background. */
 #footer {
-    background: var(--footer-bg, #d1d1d1);
+    background: var(--footer-bg, var(--q2-bg));
 }
