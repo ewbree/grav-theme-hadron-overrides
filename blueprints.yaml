@@ -45,17 +45,6 @@ form:
               label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
               help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
               default: '#eaeaea'
-            navbar-custom-color:
-              type: toggle
-              label: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.HELP
-              highlight: 0
-              default: 0
-            navbar-color:
-              type: colorpicker
-              label: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.HELP
-              default: '#d1d1d1'
             footer-color:
               type: colorpicker
               label: THEME.APPEARANCE.COLORS.FOOTER_COLOR.LABEL
@@ -81,6 +70,22 @@ form:
                 0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
+            navbar-custom-color:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            navbar-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.HELP
+              default: '#d1d1d1'
             page-width:
               type: number
               label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL

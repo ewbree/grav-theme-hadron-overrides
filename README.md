@@ -85,7 +85,8 @@ features are not listed here.
   `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
   → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
-- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`), the navbar color (`--navbar-bg`, default `#d1d1d1`, used only when Navbar Override is on, default off) and the footer color (`--footer-bg`, default `#d1d1d1`). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
+- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`) and the footer color (`--footer-bg`, default `#d1d1d1`). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
+- **Navbar color:** Theme Settings → Appearance → Layout holds the Navbar Override toggle (default off) and the Navbar Color (`--navbar-bg`, default `#d1d1d1`). The navbar color is only applied when the override is on. The settings sit in Layout, not Colors, because the Colors section broke the admin settings page.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/hadron-ewbree-additions/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.
