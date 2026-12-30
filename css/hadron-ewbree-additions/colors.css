@@ -11,9 +11,10 @@ html {
 }
 
 
-/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg) */
-#header {
-    background: var(--navbar-bg, #d1d1d1);
+/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg, only set when Custom Navbar Color is on).
+ * Sets the variable Quark 2 uses for the header background, so the header rules stay Quark's. */
+:root[data-theme="light"] {
+    --q2-nav-bg: var(--navbar-bg, rgba(255, 255, 255, 0.78));
 }
 
 /* Footer color from Theme Settings → Appearance → Colors (--footer-bg) */
