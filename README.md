@@ -12,7 +12,7 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 | --- | --- |
 | Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-additions.yaml` + blueprint default `light` |
 | Appearance toggle hidden from navbar and mobile menu (intentional, to return later) | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
-| No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from commit `7ae3656`) |
+| No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from Hadron's logo partial) |
 | Active navbar item gets a white pill instead of the dark one. Should become a toggle later | `css/hadron-ewbree-additions/navbar.css` |
 | External menu links (Contact → socials) open in a new tab (intentional, make it a toggle later.) | `templates/macros/macros.html.twig` |
 
@@ -61,7 +61,7 @@ Two pieces make a grandchild theme work:
 2. `hadron-ewbree-additions.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
    Twig namespace. Hadron's own `onTwigLoader()` already exposes Quark 2 as `@quark2`.
 
-Because `theme://` is searched child-first, `theme://css/hadron-ewbree-additions.css`, `theme://js/theme-toggle.js`, `templates/macros/macros.html.twig`, etc. in this theme automatically shadow the same paths in Hadron and Quark 2.
+`theme://` is searched child-first. A file in this theme with the same path as one in Hadron or Quark 2 replaces that file, for example `js/theme-toggle.js` and `templates/macros/macros.html.twig`. A file that exists only in this theme, such as `css/hadron-ewbree-additions.css`, is added alongside the parent files. Hadron's base template loads `theme://css/custom.css`, so a `css/custom.css` placed in this theme is picked up as the site's own stylesheet.
 
 
 ## What this theme adds
@@ -75,7 +75,7 @@ features are not listed here.
 - **Theme toggle hidden:** empty `templates/partials/theme-toggle.html.twig` plus the
   `.theme-toggle` CSS rule. Intentional for now.
 - **Logo fallback:** when no logo is set and Hide Title is off, the site title is shown
-  instead of `grav-logo.svg` (`templates/partials/logo.html.twig`, from commit `7ae3656`).
+  instead of `grav-logo.svg` (`templates/partials/logo.html.twig`).
   The fallback uses `theme_var('hide_title')` so the Hide Title option works.
 - **External menu links open in a new tab:** `templates/macros/macros.html.twig`. Intentional.
 - **Navbar active item:** white pill instead of the dark one (`css/hadron-ewbree-additions/navbar.css`).
@@ -85,7 +85,7 @@ features are not listed here.
   `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
   → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
-- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`) and the accent color. `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings, so it's the place for admin-driven color overrides.
+- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on that setting. The accent color is Hadron's own setting and is not handled in this theme's CSS.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/hadron-ewbree-additions/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.

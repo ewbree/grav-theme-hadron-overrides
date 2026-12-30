@@ -23,7 +23,7 @@ Hadron leads. Defaults match Hadron unless a deviation is recorded.
 | [0001-child-theme.md](0001-child-theme.md) | Accepted | Child theme, no edits to parent themes |
 | [0002-design-deviations.md](0002-design-deviations.md) | Living | Where this theme alters Hadron |
 | [0003-colors.md](0003-colors.md) | Accepted | Color settings |
-| [0004-colors-css.md](0004-colors-css.md) | Accepted | What `colors.css` is for |
+| [0004-css.md](0004-css.md) | Accepted | CSS overall: files, load order and the site's `custom.css` slot |
 | [9000-security.md](9000-security.md) | Accepted | Security |
 
 A major change that overrules a file takes the next free number from 9001 onwards.
