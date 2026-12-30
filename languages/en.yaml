@@ -262,6 +262,12 @@ THEME:
       BACKGROUND_COLOR:
         LABEL: Background Color
         HELP: Background color of the page.
+      NAVBAR_CUSTOM_COLOR:
+        LABEL: Navbar Override
+        HELP: Enable to use the Navbar Color below instead of the Hadron navbar color.
+        OPTIONS:
+          DISABLED: Disabled
+          ENABLED: Enabled
       NAVBAR_COLOR:
         LABEL: Navbar Color
         HELP: Background color of the navbar.
