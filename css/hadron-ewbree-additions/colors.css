@@ -11,7 +11,7 @@ html {
 }
 
 
-/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg, only set when Navbar Override is Enabled).
+/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg, only set when Navbar Override is on).
  * Sets the variable Quark 2 uses for the header background, so the header rules stay Quark's. */
 :root[data-theme="light"] {
     --q2-nav-bg: var(--navbar-bg, rgba(255, 255, 255, 0.78));
