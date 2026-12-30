@@ -11,7 +11,7 @@ Source of truth for the decisions and boundaries of this child theme. The main R
 ## Rule for Hadron
 
 1. Hadron ships it → leave it as is.
-2. Hadron ships it and this theme alters it → discuss. Leave it out unless necessary; otherwise work around it so it adds rather than overrides. Record it in [0002](0002-design-deviations.md).
+2. Hadron ships it and this theme alters it → discuss. Leave it out unless necessary; otherwise work around it so it adds rather than overrides. Record it in [0002](adr/0002-design-deviations.md).
 3. Hadron does not ship it → an addition, by design.
 
 Hadron leads. Defaults match Hadron unless a deviation is recorded.
@@ -20,10 +20,10 @@ Hadron leads. Defaults match Hadron unless a deviation is recorded.
 
 | File | Status | Purpose |
 | --- | --- | --- |
-| [0001-child-theme.md](0001-child-theme.md) | Accepted | Child theme, no edits to parent themes |
-| [0002-design-deviations.md](0002-design-deviations.md) | Living | Where this theme alters Hadron |
-| [0003-colors.md](0003-colors.md) | Accepted | Color settings |
-| [0004-css.md](0004-css.md) | Accepted | CSS overall: files, load order and the site's `custom.css` slot |
-| [9000-security.md](9000-security.md) | Accepted | Security |
+| [0001-child-theme.md](adr/0001-child-theme.md) | Accepted | Child theme, no edits to parent themes |
+| [0002-design-deviations.md](adr/0002-design-deviations.md) | Living | Where this theme alters Hadron |
+| [0003-colors.md](adr/0003-colors.md) | Accepted | Color settings |
+| [0004-css.md](adr/0004-css.md) | Accepted | CSS overall: files, load order and the site's `custom.css` slot |
+| [9000-security.md](adr/9000-security.md) | Accepted | Security |
 
 A major change that overrules a file takes the next free number from 9001 onwards.

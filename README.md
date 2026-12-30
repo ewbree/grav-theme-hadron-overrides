@@ -96,7 +96,7 @@ features are not listed here.
   duplication with Hadron's own scripts.
 - **Styling copied from Hadron:** `css/hadron-ewbree-additions.css` and `css/hadron-ewbree-additions/*.css` were copied from the
   live Hadron theme on 2026-11-19. They overlap with Hadron's rules. Edit them here from now on.
-  Some colors are still hardcoded; see [docs/0002-design-deviations.md](docs/0002-design-deviations.md#8-hardcoded-colors).
+  Some colors are still hardcoded; see [docs/adr/0002-design-deviations.md](docs/adr/0002-design-deviations.md#8-hardcoded-colors).
 - **Language files:** `languages/en.yaml` is copied from Hadron so the theme settings labels
   resolve in Admin. Without it, the blueprint tabs and fields show "Title"/"Label" placeholders.
 - **Language switcher off:** disabled in `hadron-ewbree-additions.yaml` because the site is
@@ -113,4 +113,4 @@ features are not listed here.
 
 ## Security
 
-See [docs/9000-security.md](docs/9000-security.md).
+See [docs/9000-security.md](docs/adr/9000-security.md).
