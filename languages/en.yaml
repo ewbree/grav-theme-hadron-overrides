@@ -262,6 +262,18 @@ THEME:
       BACKGROUND_COLOR:
         LABEL: Background Color
         HELP: Background color of the page.
+      NAVBAR_CUSTOM_COLOR:
+        LABEL: Navbar Override
+        HELP: Enable to use the Navbar Color below instead of the Hadron navbar color.
+      NAVBAR_COLOR:
+        LABEL: Navbar Color
+        HELP: Background color of the navbar.
+      FOOTER_CUSTOM_COLOR:
+        LABEL: Footer Override
+        HELP: Enable to use the Footer Color below instead of the Hadron footer color.
+      FOOTER_COLOR:
+        LABEL: Footer Color
+        HELP: Background color of the footer.
     ACCENT_COLOR:
       LABEL: Accent Color
       HELP: Tints links and focus rings. Leave blank for the pure monochrome palette.
@@ -333,6 +345,8 @@ THEME:
           PARENT: Open in the parent frame
           TOP: Open in the full body of the window
           SELF: Open in the same frame as it was clicked
+  ADDITIONS:
+    TITLE: Additions
   FEATURES:
     TITLE: Features
     ICONS:
