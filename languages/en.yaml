@@ -345,6 +345,8 @@ THEME:
           PARENT: Open in the parent frame
           TOP: Open in the full body of the window
           SELF: Open in the same frame as it was clicked
+  ADDITIONS:
+    TITLE: Additions
   FEATURES:
     TITLE: Features
     ICONS:

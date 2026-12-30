@@ -8,7 +8,7 @@ Hadron ships an accent color (`accent-color`, default `#242424`) and its own pag
 
 ## Decision
 
-- **Background color** is an addition, by design. It is set in Theme Settings → Appearance → Colors, with the default `#eaeaea`.
+- **Background color** is an addition, by design. It is set in Theme Settings → Additions → Colors, with the default `#eaeaea`.
 - **Accent color** is left as Hadron ships it, default `#242424`. Admins can pick any color, such as blue.
 - Links follow the accent color, since the theme does not hardcode them.
 - Admin-driven color CSS lives in [0004](0004-css.md).

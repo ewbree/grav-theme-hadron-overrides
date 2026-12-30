@@ -1,5 +1,5 @@
 
-/* Color overrides that depend on the Colors settings in Theme Settings → Appearance → Colors
+/* Color overrides that depend on the Colors settings in Theme Settings → Additions → Colors
  * (background color now; accent color to follow). Keep admin-driven color CSS here. */
 html {
     background-color: var(--page-bg, #eaeaea);
@@ -11,13 +11,13 @@ html {
 }
 
 
-/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg, only set when Navbar Override is on).
+/* Navbar color from Theme Settings → Additions → Colors (--navbar-bg, only set when Navbar Override is on).
  * Sets the variable Quark 2 uses for the header background, so the header rules stay Quark's. */
 :root[data-theme="light"] {
     --q2-nav-bg: var(--navbar-bg, rgba(255, 255, 255, 0.78));
 }
 
-/* Footer color from Theme Settings → Appearance → Colors (--footer-bg, only set when Footer Override is on).
+/* Footer color from Theme Settings → Additions → Colors (--footer-bg, only set when Footer Override is on).
  * Without the override the footer keeps Quark 2's background. */
 #footer {
     background: var(--footer-bg, var(--q2-bg));

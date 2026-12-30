@@ -11,7 +11,7 @@
 
 
 /** GLOBAL **/
-/* Entire webpage max width (set in Theme Settings → Appearance → Layout) */
+/* Entire webpage max width (set in Theme Settings → Additions → Layout) */
 .container {
     max-width: var(--page-width, 1500px) !important;
 }

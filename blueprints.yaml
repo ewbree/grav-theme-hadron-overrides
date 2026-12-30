@@ -37,77 +37,11 @@ form:
               options:
                 light: THEME.APPEARANCE.THEME_MODE.OPTIONS.LIGHT
 
-            colors_section:
-              type: section
-              title: THEME.APPEARANCE.COLORS.TITLE
-            background-color:
-              type: colorpicker
-              label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
-              default: '#eaeaea'
-            navbar-custom-color:
-              type: toggle
-              label: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
-            navbar-color:
-              type: colorpicker
-              label: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.HELP
-              default: '#d1d1d1'
-            footer-custom-color:
-              type: toggle
-              label: THEME.APPEARANCE.COLORS.FOOTER_CUSTOM_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.FOOTER_CUSTOM_COLOR.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
-            footer-color:
-              type: colorpicker
-              label: THEME.APPEARANCE.COLORS.FOOTER_COLOR.LABEL
-              help: THEME.APPEARANCE.COLORS.FOOTER_COLOR.HELP
-              default: '#d1d1d1'
             accent-color:
               type: colorpicker
               label: THEME.APPEARANCE.ACCENT_COLOR.LABEL
               help: THEME.APPEARANCE.ACCENT_COLOR.HELP
               default: '#242424'
-
-            layout_section:
-              type: section
-              title: THEME.APPEARANCE.LAYOUT.TITLE
-            full-width:
-              type: toggle
-              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
-              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
-            page-width:
-              type: number
-              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
-              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
-              size: small
-              append: px
-              default: 1500
-              validate:
-                type: number
-                min: 800
-                max: 3600
 
             branding_section:
               type: section
@@ -184,17 +118,6 @@ form:
               type: toggle
               label: THEME.APPEARANCE.HEADER.HEADER_TRANSPARENT.LABEL
               help: THEME.APPEARANCE.HEADER.HEADER_TRANSPARENT.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
-            navbar-stacked:
-              type: toggle
-              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
-              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
               highlight: 0
               default: 0
               options:
@@ -367,3 +290,87 @@ form:
               description: THEME.FEATURES.H5P.EMBED_URL.DESCRIPTION
               validate:
                 type: URL
+
+        additions:
+          type: tab
+          title: THEME.ADDITIONS.TITLE
+          fields:
+
+            colors_section:
+              type: section
+              title: THEME.APPEARANCE.COLORS.TITLE
+            background-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
+              default: '#eaeaea'
+            navbar-custom-color:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.NAVBAR_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            navbar-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.NAVBAR_COLOR.HELP
+              default: '#d1d1d1'
+            footer-custom-color:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.FOOTER_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.FOOTER_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            footer-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.FOOTER_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.FOOTER_COLOR.HELP
+              default: '#d1d1d1'
+
+            layout_section:
+              type: section
+              title: THEME.APPEARANCE.LAYOUT.TITLE
+            full-width:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            page-width:
+              type: number
+              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              size: small
+              append: px
+              default: 1500
+              validate:
+                type: number
+                min: 800
+                max: 3600
+
+            navbar-stacked:
+              type: toggle
+              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
+              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
