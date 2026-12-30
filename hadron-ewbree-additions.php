@@ -45,7 +45,12 @@ class HadronEwbreeAdditions extends Hadron
             $background = '#eaeaea';
         }
 
-        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . '; }');
+        $footer = (string) $this->config->get('theme.footer-color', '#d1d1d1');
+        if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $footer)) {
+            $footer = '#d1d1d1';
+        }
+
+        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . '; --footer-bg: ' . $footer . '; }');
         $this->grav['assets']->add('theme://js/hadron.js');
         $this->grav['assets']->addCss('theme://css/hadron-ewbree-additions.css', 87);
     }

@@ -6,6 +6,11 @@ html {
 }
 
 /* Disables the background on body wrappers such as comments or cards template */
-#body-wrapper, #footer {
+#body-wrapper {
     background: transparent;
+}
+
+/* Footer color from Theme Settings → Appearance → Colors (--footer-bg) */
+#footer {
+    background: var(--footer-bg, #d1d1d1);
 }

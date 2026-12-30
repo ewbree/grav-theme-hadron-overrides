@@ -45,6 +45,11 @@ form:
               label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
               help: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.HELP
               default: '#eaeaea'
+            footer-color:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.FOOTER_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.FOOTER_COLOR.HELP
+              default: '#d1d1d1'
             accent-color:
               type: colorpicker
               label: THEME.APPEARANCE.ACCENT_COLOR.LABEL

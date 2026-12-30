@@ -262,6 +262,9 @@ THEME:
       BACKGROUND_COLOR:
         LABEL: Background Color
         HELP: Background color of the page.
+      FOOTER_COLOR:
+        LABEL: Footer Color
+        HELP: Background color of the footer.
     ACCENT_COLOR:
       LABEL: Accent Color
       HELP: Tints links and focus rings. Leave blank for the pure monochrome palette.
