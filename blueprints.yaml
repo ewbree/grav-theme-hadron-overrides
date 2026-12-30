@@ -1,5 +1,5 @@
-name: 'Hadron Ewbree Changes'
-slug: 'hadron-ewbree-changes'
+name: 'Hadron Ewbree Additions'
+slug: 'hadron-ewbree-additions'
 type: theme
 version: 1.0.0
 description: 'Child theme of Hadron: light-only appearance, no theme toggle, bright active nav item, and external menu links opening in a new tab.'

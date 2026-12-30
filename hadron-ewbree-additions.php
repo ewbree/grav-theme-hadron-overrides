@@ -8,11 +8,11 @@ use Grav\Common\Grav;
  * Child theme of Hadron (which itself extends Quark 2).
  *
  * This theme only exists to hold overrides. It does not re-implement Hadron:
- * the `streams` setting in hadron-ewbree-changes.yaml makes `theme://` fall through to Hadron
+ * the `streams` setting in hadron-ewbree-additions.yaml makes `theme://` fall through to Hadron
  * and Quark 2, and this class exposes Hadron's templates as the `@hadron`
  * Twig namespace (Hadron's own onTwigLoader() does the same for `@quark2`).
  */
-class HadronEwbreeChanges extends Hadron
+class HadronEwbreeAdditions extends Hadron
 {
     public static function getSubscribedEvents()
     {
@@ -29,7 +29,7 @@ class HadronEwbreeChanges extends Hadron
         // Expose Hadron's templates as the @hadron namespace.
         $parentThemePath = Grav::instance()['locator']->findResource('themes://hadron');
         if ($parentThemePath === false) {
-            throw new \RuntimeException('Hadron Ewbree Changes requires the Hadron theme to be installed in user/themes/hadron.');
+            throw new \RuntimeException('Hadron Ewbree Additions requires the Hadron theme to be installed in user/themes/hadron.');
         }
         $this->grav['twig']->addPath($parentThemePath . DIRECTORY_SEPARATOR . 'templates', 'hadron');
     }
@@ -47,6 +47,6 @@ class HadronEwbreeChanges extends Hadron
 
         $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . '; }');
         $this->grav['assets']->add('theme://js/hadron.js');
-        $this->grav['assets']->addCss('theme://css/hadron-extended.css', 87);
+        $this->grav['assets']->addCss('theme://css/hadron-ewbree-additions.css', 87);
     }
 }

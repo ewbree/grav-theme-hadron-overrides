@@ -1,4 +1,4 @@
-# Hadron Ewbree Changes (Grav child theme of Hadron)
+# Hadron Ewbree Additions (Grav child theme of Hadron)
 
 Overrides built as a child theme of [Hadron](https://github.com/Crabston/grav-theme-hadron) (which is itself a
 child theme of Quark 2). No files inside `user/themes/hadron/` or `user/themes/quark2/`
@@ -10,27 +10,27 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 
 | Change | Where |
 | --- | --- |
-| Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-changes.yaml` + blueprint default `light` |
+| Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-additions.yaml` + blueprint default `light` |
 | Appearance toggle hidden from navbar and mobile menu (intentional, to return later) | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
 | No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from commit `7ae3656`) |
-| Active navbar item gets a white pill instead of the dark one. Should become a toggle later | `css/hadron-extended/navbar.css` |
+| Active navbar item gets a white pill instead of the dark one. Should become a toggle later | `css/hadron-ewbree-additions/navbar.css` |
 | External menu links (Contact → socials) open in a new tab (intentional, make it a toggle later.) | `templates/macros/macros.html.twig` |
 
 
 ## Install
 
-The theme folder must be named `hadron-ewbree-changes` (the slug in `blueprints.yaml` and the
-class name `HadronEwbreeChanges` in `hadron-ewbree-changes.php` must match it).
+The theme folder must be named `hadron-ewbree-additions` (the slug in `blueprints.yaml` and the
+class name `HadronEwbreeAdditions` in `hadron-ewbree-additions.php` must match it).
 
 ```bash
 cd /path/to/grav
-git clone <this-repo> user/themes/hadron-ewbree-changes
+git clone <this-repo> user/themes/hadron-ewbree-additions
 ```
 
 Then either:
 
-- Admin → Themes → **Hadron Ewbree Changes** → Activate, or
-- set `system.pages.theme: hadron-ewbree-changes` in `user/config/system.yaml`.
+- Admin → Themes → **Hadron Ewbree Additions** → Activate, or
+- set `system.pages.theme: hadron-ewbree-additions` in `user/config/system.yaml`.
 
 
 ### Carry over your existing theme settings
@@ -40,11 +40,11 @@ Theme settings are stored per theme, so Hadron's settings do not follow automati
 and any custom menu items come with you:
 
 ```bash
-cp user/config/themes/hadron.yaml user/config/themes/hadron-ewbree-changes.yaml
+cp user/config/themes/hadron.yaml user/config/themes/hadron-ewbree-additions.yaml
 ```
 
 The copied file normally contains only settings (no `streams:` key — that lives in the
-theme's own `hadron-ewbree-changes.yaml` and must stay there). If you never changed a setting, there
+theme's own `hadron-ewbree-additions.yaml` and must stay there). If you never changed a setting, there
 is nothing to copy for it. Note that `theme-mode` is forced to light by this theme regardless of
 any copied value.
 
@@ -55,13 +55,13 @@ Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear
 
 Two pieces make a grandchild theme work:
 
-1. `streams` in `hadron-ewbree-changes.yaml` registers `theme://` with prefixes in order:
-   `user/themes/hadron-ewbree-changes`, `user/themes/hadron`, `user/themes/quark2`.
+1. `streams` in `hadron-ewbree-additions.yaml` registers `theme://` with prefixes in order:
+   `user/themes/hadron-ewbree-additions`, `user/themes/hadron`, `user/themes/quark2`.
    This is what lets plain includes and asset URLs fall through two levels.
-2. `hadron-ewbree-changes.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
+2. `hadron-ewbree-additions.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
    Twig namespace. Hadron's own `onTwigLoader()` already exposes Quark 2 as `@quark2`.
 
-Because `theme://` is searched child-first, `theme://css/hadron-extended.css`, `theme://js/theme-toggle.js`, `templates/macros/macros.html.twig`, etc. in this theme automatically shadow the same paths in Hadron and Quark 2.
+Because `theme://` is searched child-first, `theme://css/hadron-ewbree-additions.css`, `theme://js/theme-toggle.js`, `templates/macros/macros.html.twig`, etc. in this theme automatically shadow the same paths in Hadron and Quark 2.
 
 
 ## What this theme adds
@@ -78,27 +78,27 @@ features are not listed here.
   instead of `grav-logo.svg` (`templates/partials/logo.html.twig`, from commit `7ae3656`).
   The fallback uses `theme_var('hide_title')` so the Hide Title option works.
 - **External menu links open in a new tab:** `templates/macros/macros.html.twig`. Intentional.
-- **Navbar active item:** white pill instead of the dark one (`css/hadron-extended/navbar.css`).
+- **Navbar active item:** white pill instead of the dark one (`css/hadron-ewbree-additions/navbar.css`).
 - **Stacked navbar (addition, not in Hadron `main`):** Theme Settings → Appearance → Header →
   "Logo and title above menu". When on, the logo and title sit above the menu instead of beside
   it. Handled in `templates/partials/logo.html.twig` (`navbar-stacked-marker`) and styled by the
-  `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-extended/navbar.css`. Default off.
+  `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Appearance
-  → Layout. `css/hadron-extended.css` applies it through the `--page-width` variable set by the PHP class.
-- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-changes.php`) and the accent color. `css/hadron-extended/colors.css` holds the CSS that depends on these settings, so it's the place for admin-driven color overrides.
+  → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
+- **Colors:** Theme Settings → Appearance → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`) and the accent color. `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings, so it's the place for admin-driven color overrides.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
-  `css/hadron-extended/two-col.css`. Requires the shortcode-core plugin; see
+  `css/hadron-ewbree-additions/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.
-- **Extra JavaScript:** `js/hadron.js` is loaded on every page by `hadron-ewbree-changes.php`.
+- **Extra JavaScript:** `js/hadron.js` is loaded on every page by `hadron-ewbree-additions.php`.
   It handles header scroll, parallax, the mobile menu and oembed cards, with the security
   fixes applied. Removing it breaks the mobile menu, so leave it in place. Test later for
   duplication with Hadron's own scripts.
-- **Styling copied from Hadron:** `css/hadron-extended.css` and `css/hadron-extended/*.css` were copied from the
+- **Styling copied from Hadron:** `css/hadron-ewbree-additions.css` and `css/hadron-ewbree-additions/*.css` were copied from the
   live Hadron theme on 2026-11-19. They overlap with Hadron's rules. Edit them here from now on.
   Some colors are still hardcoded; see [docs/0002-design-deviations.md](docs/0002-design-deviations.md#8-hardcoded-colors).
 - **Language files:** `languages/en.yaml` is copied from Hadron so the theme settings labels
   resolve in Admin. Without it, the blueprint tabs and fields show "Title"/"Label" placeholders.
-- **Language switcher off:** disabled in `hadron-ewbree-changes.yaml` because the site is
+- **Language switcher off:** disabled in `hadron-ewbree-additions.yaml` because the site is
   monolingual. If you add a language later, enable it under Theme Settings → Features.
 
 

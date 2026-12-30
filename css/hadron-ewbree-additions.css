@@ -1,13 +1,13 @@
 
-@import "./hadron-extended/fonts.css";
-@import "./hadron-extended/colors.css";
-@import "./hadron-extended/two-col.css";
-@import "./hadron-extended/homepage.css";
-@import "./hadron-extended/navbar.css";
-@import "./hadron-extended/contact.css";
-@import "./hadron-extended/images.css";
-@import "./hadron-extended/featured.css";
-/*@import "./hadron-extended/return-to-top.css";*/
+@import "./hadron-ewbree-additions/fonts.css";
+@import "./hadron-ewbree-additions/colors.css";
+@import "./hadron-ewbree-additions/two-col.css";
+@import "./hadron-ewbree-additions/homepage.css";
+@import "./hadron-ewbree-additions/navbar.css";
+@import "./hadron-ewbree-additions/contact.css";
+@import "./hadron-ewbree-additions/images.css";
+@import "./hadron-ewbree-additions/featured.css";
+/*@import "./hadron-ewbree-additions/return-to-top.css";*/
 
 
 /** GLOBAL **/
