@@ -4,7 +4,7 @@ Status: Living · Date: 2026-12-28
 
 Where this theme alters Hadron. Items are numbered and kept. When one is resolved, mark it Done instead of deleting it.
 
-Status values: **Open**, **Done**, **By design**.
+Status values: **Open**, **In progress**, **Done**, **By design**.
 
 | # | Item | Status | Action |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Status values: **Open**, **Done**, **By design**.
 | 2 | External menu links open in a new tab | Open | Make it an admin toggle, off by default (Hadron's behavior). |
 | 3 | Navbar active item is a white pill | Open | Make it an admin toggle, off by default (Hadron's active style). |
 | 4 | Logo falls back to the site title | By design | Nobody would use Grav's default logo on a production site. |
-| 5 | Footer and navbar background colors | Open | Restore Hadron's look by default and make them changeable in Admin (Colors section). The overrides are commented out in `css/hadron-ewbree-additions.css` and `css/hadron-ewbree-additions/navbar.css`. |
+| 5 | Footer and navbar background colors | In progress | Restore Hadron's look by default and make them changeable in Admin (Colors section). The overrides are commented out in `css/hadron-ewbree-additions.css` and `css/hadron-ewbree-additions/navbar.css`. |
 | 6 | Duplicate CSS copied from Hadron (2026-11-19) | Done | Checked against live Hadron. Still needs further fixing: `body #header` padding `!important` overrides Hadron's scrolled header; `.hero` padding-top `!important` overrides Hadron's `#hero.hero`; `.img-row` is defined in both `homepage.css` and `images.css`. |
 | 7 | Page width default 1500px | Open, outside `adr` | Adds to Hadron, but Hadron's container is 1200px. Change the default to 1200px on a new branch, not on `adr`. |
 | 8 | Hardcoded colors (see below) | Open | Turn into settings or Hadron variables where they should follow the theme. |
