@@ -262,6 +262,9 @@ THEME:
       BACKGROUND_COLOR:
         LABEL: Background Color
         HELP: Background color of the page.
+      NAVBAR_COLOR:
+        LABEL: Navbar Color
+        HELP: Background color of the navbar.
       FOOTER_COLOR:
         LABEL: Footer Color
         HELP: Background color of the footer.

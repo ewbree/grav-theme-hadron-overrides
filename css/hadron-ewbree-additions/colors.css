@@ -10,6 +10,12 @@ html {
     background: transparent;
 }
 
+
+/* Navbar color from Theme Settings → Appearance → Colors (--navbar-bg) */
+#header {
+    background: var(--navbar-bg, #d1d1d1);
+}
+
 /* Footer color from Theme Settings → Appearance → Colors (--footer-bg) */
 #footer {
     background: var(--footer-bg, #d1d1d1);
