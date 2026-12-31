@@ -43,7 +43,7 @@ body {
 /* Reduce the large default .section padding */
 #start > .section {
     padding-block: clamp(0px, 0px, 0px);
-    margin-top: 1rem;
+    margin-top: 1.1rem;
 }
 
 
