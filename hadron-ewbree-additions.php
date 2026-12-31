@@ -40,9 +40,13 @@ class HadronEwbreeAdditions extends Hadron
         $pageWidth = (int) $this->config->get('theme.page-width', 1500);
         $width = ($fullWidth || $pageWidth <= 0) ? '100%' : $pageWidth . 'px';
 
-        $background = (string) $this->config->get('theme.background-color', '#eaeaea');
-        if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $background)) {
-            $background = '#eaeaea';
+        $backgroundVar = '';
+        if (in_array($this->config->get('theme.background-custom-color'), [true, 1, '1', 'enabled'], true)) {
+            $background = (string) $this->config->get('theme.background-color', '#eaeaea');
+            if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $background)) {
+                $background = '#eaeaea';
+            }
+            $backgroundVar = ' --page-bg: ' . $background . ';';
         }
 
         $navbarVar = '';
@@ -63,7 +67,7 @@ class HadronEwbreeAdditions extends Hadron
             $footerVar = ' --footer-bg: ' . $footer . ';';
         }
 
-        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . '; --page-bg: ' . $background . ';' . $navbarVar . $footerVar . ' }');
+        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . ';' . $backgroundVar . $navbarVar . $footerVar . ' }');
         $this->grav['assets']->add('theme://js/hadron.js');
         $this->grav['assets']->addCss('theme://css/hadron-ewbree-additions.css', 87);
     }

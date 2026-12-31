@@ -21,7 +21,7 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 
 Theme Settings has an **Additions** tab at the end, after Features. Anything this theme adds to or extends from Hadron goes there:
 
-- **Colors:** background color, navbar override and navbar color, footer override and footer color.
+- **Colors:** background override and background color, navbar override and navbar color, footer override and footer color.
 - **Layout:** Full Width and Page Width.
 - **Header:** the "Logo and title above menu" toggle.
 
@@ -98,7 +98,7 @@ features are not listed here. Settings this theme adds are in the Additions tab 
   `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Additions
   → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
-- **Colors:** Theme Settings → Additions → Colors holds the background color (applied through `--page-bg` in `hadron-ewbree-additions.php`) and the footer color (`--footer-bg`, default `#d1d1d1`, used only when Footer Override is on, default off). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
+- **Colors:** Theme Settings → Additions → Colors holds the background color (`--page-bg`, default `#eaeaea`, used only when Background Override is on, default off) and the footer color (`--footer-bg`, default `#d1d1d1`, used only when Footer Override is on, default off). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
 - **Navbar color:** Theme Settings → Additions → Colors holds the Navbar Override toggle (default off) and the Navbar Color (`--navbar-bg`, default `#d1d1d1`). The navbar color is only applied when the override is on.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/hadron-ewbree-additions/two-col.css`. Requires the shortcode-core plugin; see

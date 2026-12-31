@@ -1,8 +1,10 @@
 
 /* Color overrides that depend on the Colors settings in Theme Settings → Additions → Colors
  * (background color now; accent color to follow). Keep admin-driven color CSS here. */
+/* Background color from Theme Settings → Additions → Colors (--page-bg, only set when Background Override is on).
+ * Without the override the page keeps Quark 2's background. */
 html {
-    background-color: var(--page-bg, #eaeaea);
+    background-color: var(--page-bg, var(--q2-bg));
 }
 
 /* Disables the background on body wrappers such as comments or cards template */

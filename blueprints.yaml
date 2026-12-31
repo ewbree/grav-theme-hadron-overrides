@@ -299,6 +299,17 @@ form:
             colors_section:
               type: section
               title: THEME.APPEARANCE.COLORS.TITLE
+            background-custom-color:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.BACKGROUND_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.BACKGROUND_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             background-color:
               type: colorpicker
               label: THEME.APPEARANCE.COLORS.BACKGROUND_COLOR.LABEL
