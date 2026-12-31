@@ -19,9 +19,8 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 
 Theme Settings has an **Additions** tab at the end, after Features. Anything this theme adds to or extends from Hadron goes there:
 
-- **Layout** (at the top): Show Theme Toggle, Full Width and Page Width.
+- **Layout** (at the top): Show Theme Toggle, Full Width, Page Width and "Logo and title above menu".
 - **Colors - Light Mode** and **Colors - Dark Mode:** each has a background override and background color, navbar override and navbar color, footer override and footer color.
-- **Header:** the "Logo and title above menu" toggle.
 
 Accent color and the other header and branding settings stay under Appearance, where Hadron has them. New settings for Hadron go in this tab.
 
