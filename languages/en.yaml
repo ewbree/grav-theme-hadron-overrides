@@ -277,6 +277,26 @@ THEME:
       FOOTER_COLOR:
         LABEL: Footer Color
         HELP: Background color of the footer.
+      DARK:
+        TITLE: Colors - Dark Mode
+        BACKGROUND_CUSTOM_COLOR:
+          LABEL: Background Override
+          HELP: Enable to use the Background Color below instead of the Hadron dark mode page background.
+        BACKGROUND_COLOR:
+          LABEL: Background Color
+          HELP: Background color of the page in dark mode.
+        NAVBAR_CUSTOM_COLOR:
+          LABEL: Navbar Override
+          HELP: Enable to use the Navbar Color below instead of the Hadron dark mode navbar color.
+        NAVBAR_COLOR:
+          LABEL: Navbar Color
+          HELP: Background color of the navbar in dark mode.
+        FOOTER_CUSTOM_COLOR:
+          LABEL: Footer Override
+          HELP: Enable to use the Footer Color below instead of the Hadron dark mode footer color.
+        FOOTER_COLOR:
+          LABEL: Footer Color
+          HELP: Background color of the footer in dark mode.
     ACCENT_COLOR:
       LABEL: Accent Color
       HELP: Tints links and focus rings. Leave blank for the pure monochrome palette.

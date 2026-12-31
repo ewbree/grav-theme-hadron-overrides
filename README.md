@@ -20,7 +20,7 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 
 Theme Settings has an **Additions** tab at the end, after Features. Anything this theme adds to or extends from Hadron goes there:
 
-- **Colors:** background override and background color, navbar override and navbar color, footer override and footer color.
+- **Colors - Light Mode** and **Colors - Dark Mode:** each has a background override and background color, navbar override and navbar color, footer override and footer color.
 - **Layout:** Full Width and Page Width.
 - **Header:** the "Logo and title above menu" toggle.
 
@@ -95,8 +95,7 @@ features are not listed here. Settings this theme adds are in the Additions tab 
   `.navbar:has(.navbar-stacked-marker)` rules in `css/hadron-ewbree-additions/navbar.css`. Default off.
 - **Page width:** `full-width` or `page-width` (800–3600 px) under Theme Settings → Additions
   → Layout. `css/hadron-ewbree-additions.css` applies it through the `--page-width` variable set by the PHP class.
-- **Colors:** Theme Settings → Additions → Colors - Light Mode holds the background color (`--page-bg`, default `#eaeaea`, used only when Background Override is on, default off) and the footer color (`--footer-bg`, default `#d1d1d1`, used only when Footer Override is on, default off). `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
-- **Navbar color:** Theme Settings → Additions → Colors - Light Mode holds the Navbar Override toggle (default off) and the Navbar Color (`--navbar-bg`, default `#d1d1d1`). The navbar color is only applied when the override is on.
+- **Colors:** Theme Settings → Additions holds **Colors - Light Mode** and **Colors - Dark Mode**. Each has a Background Override and Background Color (`--page-bg` / `--page-bg-dark`), Navbar Override and Navbar Color (`--navbar-bg` / `--navbar-bg-dark`), and Footer Override and Footer Color (`--footer-bg` / `--footer-bg-dark`). Overrides are off by default and only set their variable when on, so Quark 2's colors apply otherwise. `css/hadron-ewbree-additions/colors.css` holds the CSS that depends on these settings. The accent color is Hadron's own setting and is not handled in this theme's CSS.
 - **Shortcodes:** `[two_col]` and `[col side="left|right"]` in `templates/shortcodes/`, styled by
   `css/hadron-ewbree-additions/two-col.css`. Requires the shortcode-core plugin; see
   `templates/shortcodes/README.md` for registration.

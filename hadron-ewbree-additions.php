@@ -40,35 +40,32 @@ class HadronEwbreeAdditions extends Hadron
         $pageWidth = (int) $this->config->get('theme.page-width', 1500);
         $width = ($fullWidth || $pageWidth <= 0) ? '100%' : $pageWidth . 'px';
 
-        $backgroundVar = '';
-        if (in_array($this->config->get('theme.background-custom-color'), [true, 1, '1', 'enabled'], true)) {
-            $background = (string) $this->config->get('theme.background-color', '#eaeaea');
-            if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $background)) {
-                $background = '#eaeaea';
-            }
-            $backgroundVar = ' --page-bg: ' . $background . ';';
-        }
+        $colors = $this->colorVar('background-custom-color', 'background-color', '#eaeaea', 'page-bg')
+            . $this->colorVar('navbar-custom-color', 'navbar-color', '#d1d1d1', 'navbar-bg')
+            . $this->colorVar('footer-custom-color', 'footer-color', '#d1d1d1', 'footer-bg')
+            . $this->colorVar('background-custom-color-dark', 'background-color-dark', '#08090b', 'page-bg-dark')
+            . $this->colorVar('navbar-custom-color-dark', 'navbar-color-dark', '#1d1f25', 'navbar-bg-dark')
+            . $this->colorVar('footer-custom-color-dark', 'footer-color-dark', '#1d1f25', 'footer-bg-dark');
 
-        $navbarVar = '';
-        if (in_array($this->config->get('theme.navbar-custom-color'), [true, 1, '1', 'enabled'], true)) {
-            $navbar = (string) $this->config->get('theme.navbar-color', '#d1d1d1');
-            if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $navbar)) {
-                $navbar = '#d1d1d1';
-            }
-            $navbarVar = ' --navbar-bg: ' . $navbar . ';';
-        }
-
-        $footerVar = '';
-        if (in_array($this->config->get('theme.footer-custom-color'), [true, 1, '1', 'enabled'], true)) {
-            $footer = (string) $this->config->get('theme.footer-color', '#d1d1d1');
-            if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $footer)) {
-                $footer = '#d1d1d1';
-            }
-            $footerVar = ' --footer-bg: ' . $footer . ';';
-        }
-
-        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . ';' . $backgroundVar . $navbarVar . $footerVar . ' }');
+        $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . ';' . $colors . ' }');
         $this->grav['assets']->add('theme://js/hadron.js');
         $this->grav['assets']->addCss('theme://css/hadron-ewbree-additions.css', 87);
+    }
+
+    /**
+     * Returns the CSS custom property for a color override, or '' when the override is off.
+     */
+    private function colorVar(string $toggleKey, string $colorKey, string $default, string $varName): string
+    {
+        if (!in_array($this->config->get('theme.' . $toggleKey), [true, 1, '1', 'enabled'], true)) {
+            return '';
+        }
+
+        $color = (string) $this->config->get('theme.' . $colorKey, $default);
+        if (!preg_match('/^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/', $color)) {
+            $color = $default;
+        }
+
+        return ' --' . $varName . ': ' . $color . ';';
     }
 }

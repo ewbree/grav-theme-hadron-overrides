@@ -350,6 +350,58 @@ form:
               help: THEME.APPEARANCE.COLORS.FOOTER_COLOR.HELP
               default: '#d1d1d1'
 
+            colors_dark_section:
+              type: section
+              title: THEME.APPEARANCE.COLORS.DARK.TITLE
+            background-custom-color-dark:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.DARK.BACKGROUND_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.BACKGROUND_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            background-color-dark:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.DARK.BACKGROUND_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.BACKGROUND_COLOR.HELP
+              default: '#08090b'
+            navbar-custom-color-dark:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.DARK.NAVBAR_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.NAVBAR_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            navbar-color-dark:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.DARK.NAVBAR_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.NAVBAR_COLOR.HELP
+              default: '#1d1f25'
+            footer-custom-color-dark:
+              type: toggle
+              label: THEME.APPEARANCE.COLORS.DARK.FOOTER_CUSTOM_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.FOOTER_CUSTOM_COLOR.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            footer-color-dark:
+              type: colorpicker
+              label: THEME.APPEARANCE.COLORS.DARK.FOOTER_COLOR.LABEL
+              help: THEME.APPEARANCE.COLORS.DARK.FOOTER_COLOR.HELP
+              default: '#1d1f25'
+
             layout_section:
               type: section
               title: THEME.APPEARANCE.LAYOUT.TITLE
