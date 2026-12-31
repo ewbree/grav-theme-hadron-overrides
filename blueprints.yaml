@@ -301,23 +301,23 @@ form:
             layout_section:
               type: section
               title: THEME.APPEARANCE.LAYOUT.TITLE
-            full-width:
-              type: toggle
-              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
-              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
             theme-toggle:
               type: toggle
               label: THEME.APPEARANCE.LAYOUT.THEME_TOGGLE.LABEL
               help: THEME.APPEARANCE.LAYOUT.THEME_TOGGLE.HELP
               highlight: 1
               default: 1
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            full-width:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
+              highlight: 0
+              default: 0
               options:
                 1: PLUGIN_ADMIN.ENABLED
                 0: PLUGIN_ADMIN.DISABLED
