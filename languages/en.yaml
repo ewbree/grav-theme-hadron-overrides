@@ -258,7 +258,7 @@ THEME:
         LIGHT: Light
         DARK: Dark
     COLORS:
-      TITLE: Colors
+      TITLE: Colors - Light Mode
       BACKGROUND_CUSTOM_COLOR:
         LABEL: Background Override
         HELP: Enable to use the Background Color below instead of the Hadron page background.

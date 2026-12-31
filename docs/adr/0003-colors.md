@@ -12,6 +12,7 @@ Hadron ships an accent color (`accent-color`, default `#242424`) and its own pag
 - **Background:** the background override (`background-custom-color`) is off by default. When it is on, the background color (`--page-bg`, default `#eaeaea`) is used. When it is off, the page keeps Quark 2's background.
 - **Footer:** the footer override (`footer-custom-color`) is off by default. When it is on, the footer color (`--footer-bg`, default `#d1d1d1`) is used. When it is off, the footer keeps Quark 2's background.
 - **Navbar:** the navbar override (`navbar-custom-color`) is off by default. When it is on, the navbar color (`--navbar-bg`, default `#d1d1d1`) is applied. It is set on Quark 2's own `--q2-nav-bg` variable, so the header rules stay Quark 2's and only the color changes. When it is off, the navbar keeps Quark 2's translucent header.
+- These overrides apply in light mode only (`:root[data-theme="light"]`), matching the "Colors - Light Mode" section. Dark mode keeps Quark 2's colors, leaving room for separate dark-mode settings.
 - Admin-driven color CSS lives in [0004](0004-css.md).
 
 ## Consequences
