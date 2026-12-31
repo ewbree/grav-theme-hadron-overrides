@@ -301,6 +301,17 @@ form:
             layout_section:
               type: section
               title: THEME.APPEARANCE.LAYOUT.TITLE
+            navbar-stacked:
+              type: toggle
+              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
+              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
             theme-toggle:
               type: toggle
               label: THEME.APPEARANCE.LAYOUT.THEME_TOGGLE.LABEL
@@ -334,17 +345,6 @@ form:
                 type: number
                 min: 800
                 max: 3600
-            navbar-stacked:
-              type: toggle
-              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
-              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
 
             colors_section:
               type: section
