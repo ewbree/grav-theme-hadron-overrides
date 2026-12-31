@@ -10,3 +10,8 @@ streams:
 
 # Default appearance (auto follows the OS). Matches Hadron's default.
 theme-mode: auto
+
+# Set explicitly: when left to the parent theme default, Font Awesome did not load.
+fontawesome:
+  enabled: true
+  local: false
