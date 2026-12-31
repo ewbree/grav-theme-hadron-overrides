@@ -50,6 +50,15 @@ class HadronEwbreeAdditions extends Hadron
         $this->grav['assets']->addInlineCss(':root { --page-width: ' . $width . ';' . $colors . ' }');
         $this->grav['assets']->add('theme://js/hadron.js');
         $this->grav['assets']->addCss('theme://css/hadron-ewbree-additions.css', 87);
+
+        $themeToggle = $this->config->get('theme.theme-toggle', true);
+        if (in_array($themeToggle, [false, 0, '0', 'false', 'disabled', 'off'], true)) {
+            $this->grav['assets']->addInlineCss('.theme-toggle { display: none !important; }');
+            $this->grav['assets']->addInlineJs(
+                "(function () {var d = document.documentElement;try {localStorage.removeItem('quark2-theme');} catch (e) {}var pref = d.getAttribute('data-theme-default') || 'auto';var dark = pref === 'dark' || (pref === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);d.setAttribute('data-theme', dark ? 'dark' : 'light');d.setAttribute('data-theme-preference', pref);d.classList.toggle('dark', dark);})();",
+                ['group' => 'head', 'priority' => 90]
+            );
+        }
     }
 
     /**

@@ -298,6 +298,54 @@ form:
           title: THEME.ADDITIONS.TITLE
           fields:
 
+            layout_section:
+              type: section
+              title: THEME.APPEARANCE.LAYOUT.TITLE
+            navbar-stacked:
+              type: toggle
+              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
+              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            theme-toggle:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.THEME_TOGGLE.LABEL
+              help: THEME.APPEARANCE.LAYOUT.THEME_TOGGLE.HELP
+              highlight: 1
+              default: 1
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            full-width:
+              type: toggle
+              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
+              highlight: 0
+              default: 0
+              options:
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
+              validate:
+                type: bool
+            page-width:
+              type: number
+              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
+              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
+              size: small
+              append: px
+              default: 1500
+              validate:
+                type: number
+                min: 800
+                max: 3600
+
             colors_section:
               type: section
               title: THEME.APPEARANCE.COLORS.TITLE
@@ -402,40 +450,3 @@ form:
               help: THEME.APPEARANCE.COLORS.DARK.FOOTER_COLOR.HELP
               default: '#1d1f25'
 
-            layout_section:
-              type: section
-              title: THEME.APPEARANCE.LAYOUT.TITLE
-            full-width:
-              type: toggle
-              label: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.LABEL
-              help: THEME.APPEARANCE.LAYOUT.FULL_WIDTH.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool
-            page-width:
-              type: number
-              label: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.LABEL
-              help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
-              size: small
-              append: px
-              default: 1500
-              validate:
-                type: number
-                min: 800
-                max: 3600
-
-            navbar-stacked:
-              type: toggle
-              label: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.LABEL
-              help: THEME.APPEARANCE.HEADER.NAVBAR_STACKED.HELP
-              highlight: 0
-              default: 0
-              options:
-                1: PLUGIN_ADMIN.ENABLED
-                0: PLUGIN_ADMIN.DISABLED
-              validate:
-                type: bool

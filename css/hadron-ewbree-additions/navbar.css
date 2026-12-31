@@ -59,9 +59,6 @@ body #header {
    text-decoration: underline;
 }
 
-/* Removes the light/dark mode toggle in screen */
-.theme-toggle { display: none !important; }
-
 
 #header a {
    font-size: initial;

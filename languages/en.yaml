@@ -305,6 +305,9 @@ THEME:
       FULL_WIDTH:
         LABEL: Full Width
         HELP: When enabled, the page uses the full browser width and ignores Page Width.
+      THEME_TOGGLE:
+        LABEL: Show Theme Toggle
+        HELP: When enabled, visitors can switch between light and dark mode from the navbar and mobile menu. When disabled, the toggle is hidden and the site uses the Theme Mode Default only.
       PAGE_WIDTH:
         LABEL: Page Width
         HELP: Maximum width of the page content, from 800 to 3600 pixels. Ignored when Full Width is enabled.
