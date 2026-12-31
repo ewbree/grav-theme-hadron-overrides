@@ -3,6 +3,6 @@
 {% if show_toggle is null %}
     {% set show_toggle = true %}
 {% endif %}
-{% if show_toggle is not same as(false) and show_toggle is not same as(0) and show_toggle != '0' and show_toggle != 'false' and show_toggle != 'disabled' %}
+{% if show_toggle is not same as(false) and show_toggle is not same as(0) and show_toggle is not same as('0') and show_toggle is not same as('false') and show_toggle is not same as('disabled') %}
     {% include '@quark2/partials/theme-toggle.html.twig' %}
 {% endif %}
