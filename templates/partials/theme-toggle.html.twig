@@ -1,0 +1,4 @@
+{# Shows Quark 2's appearance toggle unless it is disabled in Additions → Layout → Show Theme Toggle. #}
+{% if theme_var('theme-toggle') ?? true %}
+    {% include '@quark2/partials/theme-toggle.html.twig' %}
+{% endif %}
