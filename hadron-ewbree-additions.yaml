@@ -8,5 +8,5 @@ streams:
           - user/themes/hadron
           - user/themes/quark2
 
-# The site is light-only. See js/theme-toggle.js for the runtime enforcement.
-theme-mode: light
+# Default appearance (auto follows the OS). Matches Hadron's default.
+theme-mode: auto

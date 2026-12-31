@@ -8,7 +8,7 @@ Status values: **Open**, **In progress**, **Done**, **By design**.
 
 | # | Item | Status | Action |
 | --- | --- | --- | --- |
-| 1 | Light-only mode: forced light, toggle hidden | Open | Restore Hadron's theme mode and appearance toggle. Remove the forced light in `js/theme-toggle.js`, `theme-mode: light` in `hadron-ewbree-additions.yaml`, the blueprint default, the empty toggle partial and the `.theme-toggle` rule. |
+| 1 | Light-only mode: forced light, toggle hidden | In progress | Theme mode (Auto, Light, Dark) is back: blueprint default and options restored, `theme-mode: auto` in `hadron-ewbree-additions.yaml`, and the forced-light `js/theme-toggle.js` removed so Quark 2's script loads again. Remaining: show the appearance toggle (remove the empty `templates/partials/theme-toggle.html.twig` override and the `.theme-toggle` rule). |
 | 2 | External menu links open in a new tab | Open | Make it an admin toggle, off by default (Hadron's behavior). |
 | 3 | Navbar active item is a white pill | Open | Make it an admin toggle, off by default (Hadron's active style). |
 | 4 | Logo falls back to the site title | By design | Nobody would use Grav's default logo on a production site. |

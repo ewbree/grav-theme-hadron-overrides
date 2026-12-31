@@ -6,7 +6,7 @@ Source of truth for the decisions and boundaries of this child theme. The main R
 
 **This theme is:** a personal child theme of Hadron for the AFVV site, with a few settings for layout, branding and colors.
 
-**This theme is not:** a general-purpose or redistributable theme, a fork of Hadron, a dark-mode or multi-language theme, or a place for secrets.
+**This theme is not:** a general-purpose or redistributable theme, a fork of Hadron, or a place for secrets.
 
 ## Rule for Hadron
 

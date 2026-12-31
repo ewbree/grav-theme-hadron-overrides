@@ -10,7 +10,6 @@ Decisions, deviations and security notes are in [docs/](docs/README.md).
 
 | Change | Where |
 | --- | --- |
-| Light mode forced and set as default; old saved dark preference ignored. Intentional for now, the toggle will return later | `js/theme-toggle.js` + `theme-mode: light` in `hadron-ewbree-additions.yaml` + blueprint default `light` |
 | Appearance toggle hidden from navbar and mobile menu (intentional, to return later) | empty `templates/partials/theme-toggle.html.twig` (+ `.theme-toggle` CSS rule) |
 | No logo set + hide title off → site title instead of grav-logo.svg | `templates/partials/logo.html.twig` (adapted from Hadron's logo partial) |
 | Active navbar item gets a white pill instead of the dark one. Should become a toggle later | `css/hadron-ewbree-additions/navbar.css` |
@@ -58,8 +57,8 @@ cp user/config/themes/hadron.yaml user/config/themes/hadron-ewbree-additions.yam
 
 The copied file normally contains only settings (no `streams:` key — that lives in the
 theme's own `hadron-ewbree-additions.yaml` and must stay there). If you never changed a setting, there
-is nothing to copy for it. Note that `theme-mode` is forced to light by this theme regardless of
-any copied value.
+is nothing to copy for it. `theme-mode` (Auto, Light or Dark) is a normal setting; the default is
+`auto`, matching Hadron.
 
 Finally clear the cache (Admin → Dashboard → Clear Cache, or `bin/grav clear-cache`) and hard-refresh the site (CTRL + F5).
 
@@ -74,7 +73,7 @@ Two pieces make a grandchild theme work:
 2. `hadron-ewbree-additions.php` extends `Hadron` and exposes Hadron's templates as the `@hadron`
    Twig namespace. Hadron's own `onTwigLoader()` already exposes Quark 2 as `@quark2`.
 
-`theme://` is searched child-first. A file in this theme with the same path as one in Hadron or Quark 2 replaces that file, for example `js/theme-toggle.js` and `templates/macros/macros.html.twig`. A file that exists only in this theme, such as `css/hadron-ewbree-additions.css`, is added alongside the parent files. Hadron's base template loads `theme://css/custom.css`, so a `css/custom.css` placed in this theme is picked up as the site's own stylesheet.
+`theme://` is searched child-first. A file in this theme with the same path as one in Hadron or Quark 2 replaces that file, for example `templates/partials/theme-toggle.html.twig` and `templates/macros/macros.html.twig`. A file that exists only in this theme, such as `css/hadron-ewbree-additions.css`, is added alongside the parent files. Hadron's base template loads `theme://css/custom.css`, so a `css/custom.css` placed in this theme is picked up as the site's own stylesheet.
 
 
 ## What this theme adds
@@ -82,11 +81,9 @@ Two pieces make a grandchild theme work:
 Everything below is an addition or change this theme makes on top of Hadron. Hadron's own
 features are not listed here. Settings this theme adds are in the Additions tab (see above).
 
-- **Light mode forced:** `js/theme-toggle.js` forces light on every page load and clears the
-  `quark2-theme` localStorage key (only that key) so a saved dark preference cannot stick.
-  The toggle is hidden on purpose and will return later.
 - **Theme toggle hidden:** empty `templates/partials/theme-toggle.html.twig` plus the
-  `.theme-toggle` CSS rule. Intentional for now.
+  `.theme-toggle` CSS rule. The theme-mode setting (Auto, Light, Dark) is active again and uses
+  Quark 2's own `js/theme-toggle.js`; the toggle button stays hidden for now.
 - **Logo fallback:** when no logo is set and Hide Title is off, the site title is shown
   instead of `grav-logo.svg` (`templates/partials/logo.html.twig`).
   The fallback uses `theme_var('hide_title')` so the Hide Title option works.
