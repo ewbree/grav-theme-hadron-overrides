@@ -340,7 +340,7 @@ form:
               help: THEME.APPEARANCE.LAYOUT.PAGE_WIDTH.HELP
               size: small
               append: px
-              default: 1500
+              default: 1200
               validate:
                 type: number
                 min: 800
